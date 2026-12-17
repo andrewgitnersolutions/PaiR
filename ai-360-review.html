@@ -37,34 +37,127 @@
 
     <!-- JSON-LD Structured Data (Service Schema nested in ProfessionalService) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
+{
+    "@context": "https://schema.org",
+    "@graph": [
         {
-          "@type": "ProfessionalService",
-          "@id": "https://raisemarkai.com/#organization",
-          "name": "RaiseMark",
-          "url": "https://raisemarkai.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-            "width": 1024,
-            "height": 558
-          },
-          "description": "Evidence-based AI readiness audits, policy development, and advisory services for K-12 school districts."
+            "@type": "ProfessionalService",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "description": "Evidence-based AI integration, acceptable use policies, and readiness audits for K-12 school districts.",
+            "foundingDate": "2025",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            },
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
         },
         {
-          "@type": "Service",
-          "@id": "https://raisemarkai.com/ai-360-review.html#service",
-          "name": "K-12 AI 360 Review (AI Profile Snapshot)",
-          "serviceType": "Educational AI Diagnostic & Shadow AI Audit",
-          "description": "An evidence-grounded diagnostic audit evaluating what AI tools are active across school districts, analyzing network telemetry, student data privacy risks under FERPA and COPPA, and delivering actionable governance recommendations.",
-          "provider": {
-            "@id": "https://raisemarkai.com/#organization"
-          }
+            "@type": "Service",
+            "@id": "https://raisemarkai.com/ai-360-review.html#service",
+            "name": "K-12 AI 360 Review (AI Profile Snapshot)",
+            "serviceType": "Educational AI Diagnostic & Shadow AI Audit",
+            "description": "An evidence-grounded diagnostic audit evaluating what AI tools are active across school districts, analyzing network telemetry, student data privacy risks under FERPA and COPPA, and delivering actionable governance recommendations.",
+            "url": "https://raisemarkai.com/ai-360-review.html",
+            "provider": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://raisemarkai.com/ai-360-review.html#webpage",
+            "url": "https://raisemarkai.com/ai-360-review.html",
+            "name": "AI 360 Review for K-12 Districts | RaiseMark",
+            "description": "The AI 360 Review by RaiseMark AI is an evidence-grounded diagnostic audit evaluating active AI tools, shadow AI, and student data privacy across K-12 school districts. Delivers a prioritized cabinet roadmap within 3-4 weeks.",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "mainEntity": {
+                "@id": "https://raisemarkai.com/ai-360-review.html#service"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "AI 360 Review",
+                    "item": "https://raisemarkai.com/ai-360-review.html"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What is the RaiseMark AI 360 Review?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The AI 360 Review is a diagnostic audit for K-12 school districts that establishes ground-truth visibility into every AI application active across classrooms, staff workflows, network traffic, and student devices before drafting or revising board policy."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How does the 360 Review uncover shadow AI on student and staff devices?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "RaiseMark combines network and single sign-on (SSO) telemetry analysis, device-layer app audits, and structured stakeholder intake to identify unvetted consumer apps, browser extensions, and mobile tools that bypass central procurement."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What does the CUEI-AI framework evaluate?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "CUEI-AI provides a standardized cross-tool evaluation across district applications, assessing student data privacy exposure (FERPA and COPPA), operational drawbacks, and educational efficacy to assign each tool a Retain, Right-Size, Sunset, or Discourage determination."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What deliverables does district leadership receive at the end of the review?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Cabinets receive four core artifacts: a reconciled AI Tech Stack Inventory, a Shadow AI and Privacy Vulnerability Map, CUEI-AI Portfolio Determinations across active tools, and an Executive Cabinet Briefing and Roadmap."
+                    }
+                }
+            ]
         }
-      ]
-    }
+    ]
+}
     </script>
 
     <link rel="stylesheet" href="css/global.css">
@@ -481,6 +574,34 @@
                             <strong>Board-Ready Strategic Roadmap:</strong> An executive presentation and sequential milestone plan enabling superintendents to draft enforceable Acceptable Use Policies and lead informed school board governance sessions.
                         </p>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="section section--alt faq-section" aria-labelledby="faq-heading" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                    <p>Direct answers on K-12 AI 360 Review scope, telemetry, and deliverables.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>What is the RaiseMark AI 360 Review?</summary>
+                        <div class="faq-answer"><p>The AI 360 Review is a diagnostic audit for K-12 school districts that establishes ground-truth visibility into every AI application active across classrooms, staff workflows, network traffic, and student devices before drafting or revising board policy.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How does the 360 Review uncover shadow AI on student and staff devices?</summary>
+                        <div class="faq-answer"><p>RaiseMark combines network and single sign-on (SSO) telemetry analysis, device-layer app audits, and structured stakeholder intake to identify unvetted consumer apps, browser extensions, and mobile tools that bypass central procurement.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What does the CUEI-AI framework evaluate?</summary>
+                        <div class="faq-answer"><p>CUEI-AI provides a standardized cross-tool evaluation across district applications, assessing student data privacy exposure (FERPA and COPPA), operational drawbacks, and educational efficacy to assign each tool a Retain, Right-Size, Sunset, or Discourage determination.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What deliverables does district leadership receive at the end of the review?</summary>
+                        <div class="faq-answer"><p>Cabinets receive four core artifacts: a reconciled AI Tech Stack Inventory, a Shadow AI and Privacy Vulnerability Map, CUEI-AI Portfolio Determinations across active tools, and an Executive Cabinet Briefing and Roadmap.</p></div>
+                    </details>
                 </div>
             </div>
         </section>

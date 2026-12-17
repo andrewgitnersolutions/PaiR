@@ -686,3 +686,105 @@ textarea.form-control {
     padding: 3.5rem 0;
   }
 }
+
+/* ==========================================================================
+   Accessible FAQ Disclosure Accordion (<details> / <summary>)
+   ========================================================================== */
+
+.faq-section .section-header {
+  max-width: 780px;
+}
+
+.faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.1rem 1.35rem;
+  font-family: var(--font-heading);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::before {
+  content: "";
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  flex-shrink: 0;
+  border-inline-end: 2px solid var(--crimson);
+  border-block-end: 2px solid var(--crimson);
+  transform: rotate(-45deg);
+}
+
+.faq-item[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.faq-item summary:hover {
+  background: var(--near-white);
+}
+
+.faq-item summary:focus-visible {
+  outline: 2px solid var(--navy-mid);
+  outline-offset: -2px;
+}
+
+.faq-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-item summary::before {
+    transition: transform var(--ease);
+  }
+
+  .faq-item::details-content {
+    transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out, display 0.28s ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+.faq-answer {
+  padding: 0 1.35rem 1.25rem 2.65rem;
+  color: var(--text-body);
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  text-align: left;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+.faq-answer p + p {
+  margin-top: 0.75rem;
+}

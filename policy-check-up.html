@@ -35,24 +35,96 @@
 
     <!-- Structured Data (JSON-LD WebPage Schema) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "K-12 School AI Policy Check-Up | RaiseMark",
-      "description": "Take RaiseMark's free 10-question AI Policy Check-Up to evaluate whether your district's acceptable use policy holds up across classrooms and student devices.",
-      "url": "https://raisemarkai.com/policy-check-up.html",
-      "publisher": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-          "width": 1024,
-          "height": 558
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://raisemarkai.com/policy-check-up.html#webpage",
+            "url": "https://raisemarkai.com/policy-check-up.html",
+            "name": "K-12 School AI Policy Check-Up | RaiseMark",
+            "description": "Take RaiseMark",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "AI Policy Check-Up",
+                    "item": "https://raisemarkai.com/policy-check-up.html"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What does the free K-12 AI Policy Check-Up measure?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The 10-question diagnostic evaluates whether a school district's Acceptable Use Policy covers real-world classroom AI use, shadow mobile apps, student data privacy, vendor vetting, and state compliance expectations\u2014comparing policy on paper against policy in practice."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Do we need to submit contact details to see our readiness score?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. You receive your readiness tier and policy-in-practice score immediately upon completing the 10 questions without entering any contact information. Entering your name, work email, and district is only required if you choose to unlock the itemized gap report."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Who in a school district should take the AI Policy Check-Up?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "It is designed for K-12 superintendents, assistant superintendents, chief technology officers, curriculum directors, and school board policy leads looking for an objective three-minute baseline."
+                    }
+                }
+            ]
         }
-      }
-    }
+    ]
+}
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -294,6 +366,31 @@
         </div>
         <div class="toast" id="toast" role="status" aria-live="polite"></div>
       </div>
+
+        <!-- Frequently Asked Questions -->
+        <section class="section section--alt faq-section" aria-labelledby="faq-heading" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                    <p>What the 3-minute AI Policy Check-Up evaluates and how results work.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>What does the free K-12 AI Policy Check-Up measure?</summary>
+                        <div class="faq-answer"><p>The 10-question diagnostic evaluates whether a school district&#x27;s Acceptable Use Policy covers real-world classroom AI use, shadow mobile apps, student data privacy, vendor vetting, and state compliance expectations—comparing policy on paper against policy in practice.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do we need to submit contact details to see our readiness score?</summary>
+                        <div class="faq-answer"><p>No. You receive your readiness tier and policy-in-practice score immediately upon completing the 10 questions without entering any contact information. Entering your name, work email, and district is only required if you choose to unlock the itemized gap report.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Who in a school district should take the AI Policy Check-Up?</summary>
+                        <div class="faq-answer"><p>It is designed for K-12 superintendents, assistant superintendents, chief technology officers, curriculum directors, and school board policy leads looking for an objective three-minute baseline.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- Footer -->

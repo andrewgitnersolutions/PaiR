@@ -32,26 +32,135 @@
     <meta name="twitter:description" content="Track K-12 artificial intelligence and acceptable use policy (AUP) state mandates, legislative deadlines, and official department of education guidance.">
     <meta name="twitter:image" content="https://raisemarkai.com/assets/raisemark-logo.png">
 
-    <!-- Structured Data (JSON-LD WebPage Schema) -->
+    <!-- Structured Data (JSON-LD Graph: Organization, WebPage, Dataset, BreadcrumbList, FAQPage) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "50-State K-12 AI Policy & AUP Tracker | RaiseMark",
-      "description": "Track K-12 artificial intelligence and acceptable use policy (AUP) state mandates, legislative deadlines, and official department of education guidance.",
-      "url": "https://raisemarkai.com/ai-policy-tracker.html",
-      "publisher": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-          "width": 1024,
-          "height": 558
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://raisemarkai.com/ai-policy-tracker.html#webpage",
+            "url": "https://raisemarkai.com/ai-policy-tracker.html",
+            "name": "50-State K-12 AI Policy & AUP Tracker | RaiseMark",
+            "description": "Track K-12 artificial intelligence and acceptable use policy (AUP) state mandates, legislative deadlines, and official department of education guidance.",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "about": {
+                "@id": "https://raisemarkai.com/ai-policy-tracker.html#dataset"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "Dataset",
+            "@id": "https://raisemarkai.com/ai-policy-tracker.html#dataset",
+            "name": "50-State K-12 AI Policy & Acceptable Use Policy (AUP) Legal Tracker",
+            "description": "State-by-state legal status, statutory mandates, voluntary department of education guidance, deadlines, and key district requirements for K-12 artificial intelligence and Acceptable Use Policies across all 50 U.S. states.",
+            "url": "https://raisemarkai.com/ai-policy-tracker.html",
+            "creator": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "spatialCoverage": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "temporalCoverage": "2024/2026",
+            "dateModified": "2026-12-17",
+            "isAccessibleForFree": true,
+            "keywords": [
+                "K-12 AI policy",
+                "school district acceptable use policy",
+                "state AI education mandates",
+                "student data privacy",
+                "AI-Ready Schools Act"
+            ],
+            "variableMeasured": [
+                "State AI Policy Status (Mandate, Guidance, Emerging)",
+                "Statutory Deadline or Effective Date",
+                "Key District Requirement",
+                "State Department of Education Guidance Link",
+                "RaiseMark Urgency Classification"
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "50-State AI Policy Tracker",
+                    "item": "https://raisemarkai.com/ai-policy-tracker.html"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Which U.S. states currently mandate a K-12 school district AI policy?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Five states have binding statutory mandates tracked here: Maryland (SB 720, AI-Ready Schools Act), Ohio (RC 3301.24 / HB 96, effective July 1, 2026), Oklahoma (SB 1734, before the 2027\u201328 school year), Tennessee (2024 law in effect since the 2024\u201325 school year), and West Virginia (HB 5205, conditional July 2027 deadline)."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "What is the difference between Mandate, Guidance, and Emerging states in this tracker?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mandate means a state statute requires local school districts or boards to adopt an AI policy. Guidance means the state department of education has published a voluntary AI framework or toolkit without a universal district mandate. Emerging means no statewide district-policy mandate is confirmed, though legislation or pilots may be active."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How should superintendents and boards verify state AI policy requirements before adopting a policy?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Use the state status and linked department of education reference as a baseline, confirm the current statutory text or state guidance directly before board action, and pair state compliance with a diagnostic audit of actual classroom and student-device AI use."
+                    }
+                }
+            ]
         }
-      }
-    }
+    ]
+}
     </script>
 
     <link rel="stylesheet" href="css/global.css">
@@ -71,8 +180,12 @@
     .rm-tracker .fbtn.active{background:var(--t-navy);color:#fff;border-color:var(--t-navy);}
     .rm-tracker table{width:100%;border-collapse:collapse;}
     .rm-tracker th{background:var(--t-navy);color:#fff;text-align:left;padding:9px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.4px;}
-    .rm-tracker th[data-k]{cursor:pointer;}
-    .rm-tracker th.sorted::after{content:" \25B4";}.rm-tracker th.sorted.desc::after{content:" \25BE";}
+    .rm-tracker th:has(> .sort-btn){padding:0;}
+    .rm-tracker .sort-btn{width:100%;min-height:36px;padding:9px 10px;background:transparent;border:0;color:inherit;font:inherit;text-transform:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;display:flex;align-items:center;gap:4px;}
+    .rm-tracker .sort-btn:focus-visible{outline:2px solid var(--white);outline-offset:-2px;}
+    .rm-tracker th[aria-sort="ascending"] .sort-btn::after{content:" \25B4";}
+    .rm-tracker th[aria-sort="descending"] .sort-btn::after{content:" \25BE";}
+    .rm-tracker tr[hidden]{display:none;}
     .rm-tracker td{padding:9px 10px;border-bottom:1px solid var(--t-lgrey);vertical-align:top;}
     .rm-tracker tr:hover td{background:var(--t-nwhite);}
     .rm-tracker .st{font-size:13px;width:42px;font-weight:700;color:var(--t-navy);}
@@ -136,13 +249,13 @@
         <section class="section">
             <div class="container">
                 <div class="rm-tracker">
-                    <p class="meta" id="meta"></p>
+                    <p class="meta" id="meta">50 states &middot; 5 with binding mandates &middot; 27 with voluntary guidance &middot; updated June 2026</p>
 
                     <div class="note-banner">
                         <strong>Read before relying on this.</strong> Researched June 2026 from Ballotpedia, ExcelinEd, FutureEd, AI for Education, MultiState, and state DOE sources. <strong>Mandate states are individually verified.</strong> Guidance and emerging classifications change frequently (130+ AI-in-education bills are active across 30+ states this session) &mdash; confirm against the current state statute or DOE before acting.
                     </div>
 
-                    <div class="cards" id="cards"></div>
+                    <div class="cards" id="cards"><div class="card crim"><div class="n">5</div><div class="l">Mandate states (law)</div></div><div class="card"><div class="n">27</div><div class="l">Guidance states</div></div><div class="card"><div class="n">18</div><div class="l">Emerging / limited</div></div><div class="card crim"><div class="n">5</div><div class="l">High-urgency (active deadline)</div></div></div>
 
                     <div class="controls">
                         <input id="search" placeholder="Search state, requirement, or deadline&hellip;" autocomplete="off" aria-label="Search states, requirements, or deadlines">
@@ -159,25 +272,101 @@
                         <span><span class="dot" style="background:#E8ECF2;border:1px solid #CDD4E0"></span> Emerging &mdash; no statewide mandate; pending or limited</span>
                     </div>
 
-                    <div class="tbl-wrap" style="margin-top:12px;">
+                    <p id="sort-status" class="sr-only" role="status"></p>
+                    <div class="tbl-wrap" tabindex="0" role="region" aria-labelledby="tracker-table-caption" style="margin-top:12px;">
                     <table id="tbl">
-                        <caption class="sr-only">State-by-state K-12 AI policy mandates, deadlines, and guidance. Column headers are sortable.</caption>
+                        <caption id="tracker-table-caption" class="sr-only">State-by-state K-12 AI policy mandates, deadlines, and guidance. Column headers are sortable.</caption>
                         <thead><tr>
-                            <th scope="col" data-k="abbr" class="st" role="columnheader" tabindex="0" aria-sort="none">St</th>
-                            <th scope="col" data-k="state" role="columnheader" tabindex="0" aria-sort="none">State</th>
-                            <th scope="col" data-k="status" role="columnheader" tabindex="0" aria-sort="none">Status</th>
-                            <th scope="col" data-k="deadline" role="columnheader" tabindex="0" aria-sort="none">Deadline / In effect</th>
-                            <th scope="col" data-k="req" class="col-hide" role="columnheader" tabindex="0" aria-sort="none">Key requirement</th>
+                            <th scope="col" data-k="abbr" data-type="text" class="st"><button type="button" class="sort-btn" aria-description="Sortable">St</button></th>
+                            <th scope="col" data-k="state" data-type="text"><button type="button" class="sort-btn" aria-description="Sortable">State</button></th>
+                            <th scope="col" data-k="status" data-type="text"><button type="button" class="sort-btn" aria-description="Sortable">Status</button></th>
+                            <th scope="col" data-k="deadline" data-type="text"><button type="button" class="sort-btn" aria-description="Sortable">Deadline / In effect</button></th>
+                            <th scope="col" data-k="req" data-type="text" class="col-hide"><button type="button" class="sort-btn" aria-description="Sortable">Key requirement</button></th>
                             <th scope="col">Guidance</th>
-                            <th scope="col" data-k="urgRank" role="columnheader" tabindex="0" aria-sort="descending">RaiseMark urgency</th>
+                            <th scope="col" data-k="urgRank" data-type="number" aria-sort="descending"><button type="button" class="sort-btn" aria-description="Sortable">RaiseMark urgency</button></th>
                         </tr></thead>
-                        <tbody id="tb"></tbody>
+                        <tbody id="tb">
+                        <tr data-abbr="MD" data-state="Maryland" data-status="Mandate" data-deadline="Rolling (aligned to state guidance)" data-req="SB 720 (AI-Ready Schools Act): districts adopt aligned AI policies, designate AI coordinators; statewide collaborative &amp; PD." data-urg-rank="3"><td class="st">MD</td><td>Maryland</td><td><span class="badge b-mandate">Mandate</span></td><td class="dl">Rolling (aligned to state guidance)</td><td class="req col-hide">SB 720 (AI-Ready Schools Act): districts adopt aligned AI policies, designate AI coordinators; statewide collaborative &amp; PD.</td><td><a href="https://marylandpublicschools.org/stateboard/documents/2026/0224/artificial-intelligence-guidance-a.pdf" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Maryland (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-high" data-value="3">High</td></tr>
+                        <tr data-abbr="OH" data-state="Ohio" data-status="Mandate" data-deadline="Jul 1, 2026" data-req="RC 3301.24 / HB 96: EVERY district, community &amp; STEM school must adopt an AI policy. Statute addresses deepfakes, data &amp; discipline. Model policy released Jan 2026." data-urg-rank="3"><td class="st">OH</td><td>Ohio</td><td><span class="badge b-mandate">Mandate</span></td><td class="dl">Jul 1, 2026</td><td class="req col-hide">RC 3301.24 / HB 96: EVERY district, community &amp; STEM school must adopt an AI policy. Statute addresses deepfakes, data &amp; discipline. Model policy released Jan 2026.</td><td><a href="https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Ohio (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-high" data-value="3">High</td></tr>
+                        <tr data-abbr="OK" data-state="Oklahoma" data-status="Mandate" data-deadline="Before 2027-28 school year" data-req="SB 1734 (Responsible Technology in Schools Act): adopt written AI policy; approved/prohibited uses, data minimization, annual parent disclosure, human review of high-stakes decisions." data-urg-rank="3"><td class="st">OK</td><td>Oklahoma</td><td><span class="badge b-mandate">Mandate</span></td><td class="dl">Before 2027-28 school year</td><td class="req col-hide">SB 1734 (Responsible Technology in Schools Act): adopt written AI policy; approved/prohibited uses, data minimization, annual parent disclosure, human review of high-stakes decisions.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Oklahoma" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Oklahoma (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-high" data-value="3">High</td></tr>
+                        <tr data-abbr="TN" data-state="Tennessee" data-status="Mandate" data-deadline="In effect (since 2024-25 SY)" data-req="2024 law: local &amp; charter boards must adopt an AI policy on student/faculty/staff use and submit to the state DOE. First statewide AI-policy mandate." data-urg-rank="3"><td class="st">TN</td><td>Tennessee</td><td><span class="badge b-mandate">Mandate</span></td><td class="dl">In effect (since 2024-25 SY)</td><td class="req col-hide">2024 law: local &amp; charter boards must adopt an AI policy on student/faculty/staff use and submit to the state DOE. First statewide AI-policy mandate.</td><td><a href="https://tnscore.org/resources/tennessee-opportunity-for-ai-in-education" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Tennessee (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-high" data-value="3">High</td></tr>
+                        <tr data-abbr="WV" data-state="West Virginia" data-status="Mandate" data-deadline="Jul 2027 (conditional)" data-req="HB 5205: state board model AI policies auto-apply to districts that fail to adopt a compliant local policy by July 2027. WVDE guidance also published." data-urg-rank="3"><td class="st">WV</td><td>West Virginia</td><td><span class="badge b-mandate">Mandate</span></td><td class="dl">Jul 2027 (conditional)</td><td class="req col-hide">HB 5205: state board model AI policies auto-apply to districts that fail to adopt a compliant local policy by July 2027. WVDE guidance also published.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#West_Virginia" target="_blank" rel="noopener noreferrer" aria-label="View guidance for West Virginia (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-high" data-value="3">High</td></tr>
+                        <tr data-abbr="AL" data-state="Alabama" data-status="Guidance" data-deadline="Voluntary" data-req="ALSDE AI Policy Template for LEAs (8 pillars); districts encouraged to adopt &amp; customize." data-urg-rank="2"><td class="st">AL</td><td>Alabama</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">ALSDE AI Policy Template for LEAs (8 pillars); districts encouraged to adopt &amp; customize.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Alabama" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Alabama (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="CA" data-state="California" data-status="Guidance" data-deadline="Voluntary + privacy law" data-req="CDE &#x27;Learning With AI&#x27; guidance (non-binding). AB 1159 strengthens student-data privacy &amp; bars training AI on student data." data-urg-rank="2"><td class="st">CA</td><td>California</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary + privacy law</td><td class="req col-hide">CDE &#x27;Learning With AI&#x27; guidance (non-binding). AB 1159 strengthens student-data privacy &amp; bars training AI on student data.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#California" target="_blank" rel="noopener noreferrer" aria-label="View guidance for California (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="CO" data-state="Colorado" data-status="Guidance" data-deadline="Voluntary" data-req="Colorado Roadmap for AI in K-12 (CDE/CEI); equity &amp; ethical-use focus." data-urg-rank="2"><td class="st">CO</td><td>Colorado</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">Colorado Roadmap for AI in K-12 (CDE/CEI); equity &amp; ethical-use focus.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Colorado" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Colorado (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="CT" data-state="Connecticut" data-status="Guidance" data-deadline="Voluntary" data-req="State AI guidance &amp; resources for safe, effective integration." data-urg-rank="2"><td class="st">CT</td><td>Connecticut</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">State AI guidance &amp; resources for safe, effective integration.</td><td><a href="https://portal.ct.gov/das/ctedtech/commission-for-educational-technology/initiatives/artificial-intelligence?language=en_US" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Connecticut (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="GA" data-state="Georgia" data-status="Guidance" data-deadline="Voluntary" data-req="Comprehensive DOE guidance incl. process for districts to adopt AI policies &amp; handbook updates." data-urg-rank="2"><td class="st">GA</td><td>Georgia</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">Comprehensive DOE guidance incl. process for districts to adopt AI policies &amp; handbook updates.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Georgia" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Georgia (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="IL" data-state="Illinois" data-status="Guidance" data-deadline="Voluntary + privacy law" data-req="State guidance emerging; SB 3735 lets families opt out of AI grading &amp; restricts student-data use for AI training." data-urg-rank="2"><td class="st">IL</td><td>Illinois</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary + privacy law</td><td class="req col-hide">State guidance emerging; SB 3735 lets families opt out of AI grading &amp; restricts student-data use for AI training.</td><td><a href="https://www.aiforeducation.io/ai-resources/state-ai-guidance" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Illinois (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="IN" data-state="Indiana" data-status="Guidance" data-deadline="Voluntary + privacy law" data-req="DOE AI guidance (literacy, security, PII). New 2026 data-privacy frameworks." data-urg-rank="2"><td class="st">IN</td><td>Indiana</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary + privacy law</td><td class="req col-hide">DOE AI guidance (literacy, security, PII). New 2026 data-privacy frameworks.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Indiana" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Indiana (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="KY" data-state="Kentucky" data-status="Guidance" data-deadline="Voluntary" data-req="DOE guidance; community engagement, monitoring &amp; post-adoption evaluation." data-urg-rank="2"><td class="st">KY</td><td>Kentucky</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE guidance; community engagement, monitoring &amp; post-adoption evaluation.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Kentucky" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Kentucky (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="LA" data-state="Louisiana" data-status="Guidance" data-deadline="Voluntary" data-req="LDOE guide; data security, plagiarism, classroom integration, relevant laws." data-urg-rank="2"><td class="st">LA</td><td>Louisiana</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">LDOE guide; data security, plagiarism, classroom integration, relevant laws.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Louisiana" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Louisiana (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="MN" data-state="Minnesota" data-status="Guidance" data-deadline="Voluntary" data-req="DOE guiding principles; access/equity &amp; digital-divide focus." data-urg-rank="2"><td class="st">MN</td><td>Minnesota</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE guiding principles; access/equity &amp; digital-divide focus.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Minnesota" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Minnesota (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="MO" data-state="Missouri" data-status="Guidance" data-deadline="Voluntary" data-req="DOE framework for LEAs; PD, data privacy, policy development." data-urg-rank="2"><td class="st">MO</td><td>Missouri</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE framework for LEAs; PD, data privacy, policy development.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Missouri" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Missouri (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="NM" data-state="New Mexico" data-status="Guidance" data-deadline="Voluntary" data-req="DOE guidance tied to Digital Equity in Education Act; human-centric AI." data-urg-rank="2"><td class="st">NM</td><td>New Mexico</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE guidance tied to Digital Equity in Education Act; human-centric AI.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#New_Mexico" target="_blank" rel="noopener noreferrer" aria-label="View guidance for New Mexico (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="NY" data-state="New York" data-status="Emerging" data-deadline="—" data-req="NYSED engagement &amp; data-privacy law (Ed Law 2-d) context; no AUP mandate confirmed." data-urg-rank="2"><td class="st">NY</td><td>New York</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">NYSED engagement &amp; data-privacy law (Ed Law 2-d) context; no AUP mandate confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="NC" data-state="North Carolina" data-status="Guidance" data-deadline="Voluntary" data-req="DPI implementation roadmap; sample generative-AI integrity amendment &amp; literacy by grade." data-urg-rank="2"><td class="st">NC</td><td>North Carolina</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DPI implementation roadmap; sample generative-AI integrity amendment &amp; literacy by grade.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#North_Carolina" target="_blank" rel="noopener noreferrer" aria-label="View guidance for North Carolina (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="TX" data-state="Texas" data-status="Emerging" data-deadline="—" data-req="TEA activity &amp; large-district policies; no statewide AUP mandate confirmed; watch legislation." data-urg-rank="2"><td class="st">TX</td><td>Texas</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">TEA activity &amp; large-district policies; no statewide AUP mandate confirmed; watch legislation.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="UT" data-state="Utah" data-status="Guidance" data-deadline="Voluntary + sandbox law" data-req="State AI framework; SB 322 creates a 5-yr ed-tech regulatory sandbox with privacy/safety &amp; human-in-the-loop requirements." data-urg-rank="2"><td class="st">UT</td><td>Utah</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary + sandbox law</td><td class="req col-hide">State AI framework; SB 322 creates a 5-yr ed-tech regulatory sandbox with privacy/safety &amp; human-in-the-loop requirements.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Utah" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Utah (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="VA" data-state="Virginia" data-status="Guidance" data-deadline="Voluntary" data-req="Guidelines for AI integration; roles, responsibilities &amp; ongoing advisory." data-urg-rank="2"><td class="st">VA</td><td>Virginia</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">Guidelines for AI integration; roles, responsibilities &amp; ongoing advisory.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Virginia" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Virginia (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="WA" data-state="Washington" data-status="Guidance" data-deadline="Voluntary" data-req="OSPI human-centered AI guidance (&#x27;HAIH&#x27;); PD &amp; policy sections; cautions on AI detection." data-urg-rank="2"><td class="st">WA</td><td>Washington</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">OSPI human-centered AI guidance (&#x27;HAIH&#x27;); PD &amp; policy sections; cautions on AI detection.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Washington" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Washington (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="WI" data-state="Wisconsin" data-status="Guidance" data-deadline="Voluntary" data-req="DPI evolving guidance; ethics, data policy, PD, equity." data-urg-rank="2"><td class="st">WI</td><td>Wisconsin</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DPI evolving guidance; ethics, data policy, PD, equity.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Wisconsin" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Wisconsin (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-med" data-value="2">Med</td></tr>
+                        <tr data-abbr="AK" data-state="Alaska" data-status="Guidance" data-deadline="Voluntary (Oct 2025)" data-req="Alaska K-12 AI Framework (State Board of Education, Oct 2025); guidance for districts." data-urg-rank="1"><td class="st">AK</td><td>Alaska</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary (Oct 2025)</td><td class="req col-hide">Alaska K-12 AI Framework (State Board of Education, Oct 2025); guidance for districts.</td><td><a href="https://education.alaska.gov/State_Board/october-2025/9.1_Alaska%20K12%20AI%20Framework_final_v2.pdf" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Alaska (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="AZ" data-state="Arizona" data-status="Emerging" data-deadline="—" data-req="No statewide mandate; district-led policies; legislation/guidance limited." data-urg-rank="1"><td class="st">AZ</td><td>Arizona</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate; district-led policies; legislation/guidance limited.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="AR" data-state="Arkansas" data-status="Emerging" data-deadline="—" data-req="State AI initiatives growing; no district-policy mandate confirmed." data-urg-rank="1"><td class="st">AR</td><td>Arkansas</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">State AI initiatives growing; no district-policy mandate confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="DE" data-state="Delaware" data-status="Guidance" data-deadline="Voluntary" data-req="Council on Educational Technology guidance; bias &amp; equity emphasis." data-urg-rank="1"><td class="st">DE</td><td>Delaware</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">Council on Educational Technology guidance; bias &amp; equity emphasis.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Delaware" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Delaware (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="FL" data-state="Florida" data-status="Emerging" data-deadline="—" data-req="No statewide AUP mandate confirmed; district-led; monitor legislation." data-urg-rank="1"><td class="st">FL</td><td>Florida</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide AUP mandate confirmed; district-led; monitor legislation.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="HI" data-state="Hawaii" data-status="Guidance" data-deadline="Voluntary" data-req="Employee AI framework; cautions against AI-detection tools." data-urg-rank="1"><td class="st">HI</td><td>Hawaii</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">Employee AI framework; cautions against AI-detection tools.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Hawaii" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Hawaii (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="ID" data-state="Idaho" data-status="Emerging" data-deadline="—" data-req="No statewide mandate or DOE guidance confirmed." data-urg-rank="1"><td class="st">ID</td><td>Idaho</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate or DOE guidance confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="IA" data-state="Iowa" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; monitor." data-urg-rank="1"><td class="st">IA</td><td>Iowa</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; monitor.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="KS" data-state="Kansas" data-status="Emerging" data-deadline="—" data-req="No statewide mandate or DOE guidance confirmed." data-urg-rank="1"><td class="st">KS</td><td>Kansas</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate or DOE guidance confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="ME" data-state="Maine" data-status="Guidance" data-deadline="Voluntary (Feb 2025)" data-req="Interactive AI Guidance Toolkit; policy &amp; data-privacy best practices." data-urg-rank="1"><td class="st">ME</td><td>Maine</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary (Feb 2025)</td><td class="req col-hide">Interactive AI Guidance Toolkit; policy &amp; data-privacy best practices.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Maine" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Maine (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="MA" data-state="Massachusetts" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; active district &amp; legislative interest." data-urg-rank="1"><td class="st">MA</td><td>Massachusetts</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; active district &amp; legislative interest.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="MI" data-state="Michigan" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; guidance limited." data-urg-rank="1"><td class="st">MI</td><td>Michigan</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; guidance limited.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="MS" data-state="Mississippi" data-status="Guidance" data-deadline="Voluntary" data-req="DOE classroom guidance; cautious use of AI-detection tools." data-urg-rank="1"><td class="st">MS</td><td>Mississippi</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE classroom guidance; cautious use of AI-detection tools.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Mississippi" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Mississippi (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="MT" data-state="Montana" data-status="Emerging" data-deadline="—" data-req="No statewide mandate or DOE guidance confirmed." data-urg-rank="1"><td class="st">MT</td><td>Montana</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate or DOE guidance confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="NE" data-state="Nebraska" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; monitor." data-urg-rank="1"><td class="st">NE</td><td>Nebraska</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; monitor.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="NV" data-state="Nevada" data-status="Guidance" data-deadline="Voluntary" data-req="DOE &#x27;STELLAR&#x27; AI framework; literacy, security, transparency." data-urg-rank="1"><td class="st">NV</td><td>Nevada</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE &#x27;STELLAR&#x27; AI framework; literacy, security, transparency.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Nevada" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Nevada (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="NH" data-state="New Hampshire" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; district-led." data-urg-rank="1"><td class="st">NH</td><td>New Hampshire</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; district-led.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="NJ" data-state="New Jersey" data-status="Emerging" data-deadline="—" data-req="State AI initiatives &amp; pilots growing; no district-policy mandate confirmed." data-urg-rank="1"><td class="st">NJ</td><td>New Jersey</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">State AI initiatives &amp; pilots growing; no district-policy mandate confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="ND" data-state="North Dakota" data-status="Guidance" data-deadline="Voluntary" data-req="DPI K-12 AI guidance framework." data-urg-rank="1"><td class="st">ND</td><td>North Dakota</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DPI K-12 AI guidance framework.</td><td><a href="https://www.nd.gov/dpi/policyguidelines/north-dakota-k-12-ai-guidance-framework" target="_blank" rel="noopener noreferrer" aria-label="View guidance for North Dakota (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="OR" data-state="Oregon" data-status="Guidance" data-deadline="Voluntary" data-req="ODE generative-AI guidance; equity &amp; data-privacy considerations." data-urg-rank="1"><td class="st">OR</td><td>Oregon</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">ODE generative-AI guidance; equity &amp; data-privacy considerations.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Oregon" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Oregon (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="PA" data-state="Pennsylvania" data-status="Emerging" data-deadline="—" data-req="State AI pilots &amp; guidance developing; no district-policy mandate confirmed." data-urg-rank="1"><td class="st">PA</td><td>Pennsylvania</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">State AI pilots &amp; guidance developing; no district-policy mandate confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="RI" data-state="Rhode Island" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed; monitor." data-urg-rank="1"><td class="st">RI</td><td>Rhode Island</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed; monitor.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="SC" data-state="South Carolina" data-status="Emerging" data-deadline="—" data-req="No statewide mandate or DOE guidance confirmed." data-urg-rank="1"><td class="st">SC</td><td>South Carolina</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate or DOE guidance confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="SD" data-state="South Dakota" data-status="Emerging" data-deadline="—" data-req="No statewide mandate confirmed." data-urg-rank="1"><td class="st">SD</td><td>South Dakota</td><td><span class="badge b-emerging">Emerging</span></td><td class="dl">—</td><td class="req col-hide">No statewide mandate confirmed.</td><td><span style="color:var(--t-mgrey)">&mdash;</span></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="VT" data-state="Vermont" data-status="Guidance" data-deadline="Voluntary (Jan 2026)" data-req="State framework for responsible AI adoption in K-12." data-urg-rank="1"><td class="st">VT</td><td>Vermont</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary (Jan 2026)</td><td class="req col-hide">State framework for responsible AI adoption in K-12.</td><td><a href="https://static1.squarespace.com/static/64398599b0c21f1705fb8fb3/t/69866f7bf56f56652beb60e8/1770418043581/Vermont+edu-aoe-ai-guidance-for-education.pdf" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Vermont (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        <tr data-abbr="WY" data-state="Wyoming" data-status="Guidance" data-deadline="Voluntary" data-req="DOE guidance to help districts develop AI use policies for students/staff." data-urg-rank="1"><td class="st">WY</td><td>Wyoming</td><td><span class="badge b-guidance">Guidance</span></td><td class="dl">Voluntary</td><td class="req col-hide">DOE guidance to help districts develop AI use policies for students/staff.</td><td><a href="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education#Wyoming" target="_blank" rel="noopener noreferrer" aria-label="View guidance for Wyoming (opens in new tab)" style="color:var(--t-crimson);font-weight:600;text-decoration:none">View &#8599;</a></td><td class="urg urg-low" data-value="1">Low</td></tr>
+                        </tbody>
                     </table>
                     </div>
 
                     <p class="foot">
                         Sources: Ohio Dept. of Education &amp; Workforce (RC 3301.24 / HB 96, model policy Jan 2026) &middot; Tennessee 2024 AI policy law &middot; Oklahoma SB 1734 (Responsible Technology in Schools Act) &middot; Maryland SB 720 (AI-Ready Schools Act) &middot; West Virginia HB 5205 &middot; Ballotpedia &ldquo;AI guidance issued by state departments of education&rdquo; &middot; ExcelinEd &ldquo;State K-12 AI Policy in 2026&rdquo; &middot; FutureEd 2026 Legislative Tracker &middot; AI for Education state guidance map. Urgency reflects engagement priority, not legal advice.
                     </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="section section--alt faq-section" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                    <p>Direct answers on state K-12 AI mandates, voluntary guidance, and policy verification.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Which U.S. states currently mandate a K-12 school district AI policy?</summary>
+                        <div class="faq-answer"><p>Five states have binding statutory mandates tracked here: Maryland (SB 720, AI-Ready Schools Act), Ohio (RC 3301.24 / HB 96, effective July 1, 2026), Oklahoma (SB 1734, before the 2027–28 school year), Tennessee (2024 law in effect since the 2024–25 school year), and West Virginia (HB 5205, conditional July 2027 deadline).</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What is the difference between Mandate, Guidance, and Emerging states in this tracker?</summary>
+                        <div class="faq-answer"><p>Mandate means a state statute requires local school districts or boards to adopt an AI policy. Guidance means the state department of education has published a voluntary AI framework or toolkit without a universal district mandate. Emerging means no statewide district-policy mandate is confirmed, though legislation or pilots may be active.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How should superintendents and boards verify state AI policy requirements before adopting a policy?</summary>
+                        <div class="faq-answer"><p>Use the state status and linked department of education reference as a baseline, confirm the current statutory text or state guidance directly before board action, and pair state compliance with a diagnostic audit of actual classroom and student-device AI use.</p></div>
+                    </details>
                 </div>
             </div>
         </section>
@@ -263,93 +452,104 @@
     const URG={High:3,Med:2,Low:1};
     const BP="https://ballotpedia.org/AI_guidance_issued_by_state_departments_of_education";
     const LINKS={AL:BP+"#Alabama",AK:"https://education.alaska.gov/State_Board/october-2025/9.1_Alaska%20K12%20AI%20Framework_final_v2.pdf",CA:BP+"#California",CO:BP+"#Colorado",CT:"https://portal.ct.gov/das/ctedtech/commission-for-educational-technology/initiatives/artificial-intelligence?language=en_US",DE:BP+"#Delaware",GA:BP+"#Georgia",HI:BP+"#Hawaii",IL:"https://www.aiforeducation.io/ai-resources/state-ai-guidance",IN:BP+"#Indiana",KY:BP+"#Kentucky",LA:BP+"#Louisiana",ME:BP+"#Maine",MD:"https://marylandpublicschools.org/stateboard/documents/2026/0224/artificial-intelligence-guidance-a.pdf",MN:BP+"#Minnesota",MS:BP+"#Mississippi",MO:BP+"#Missouri",NV:BP+"#Nevada",NM:BP+"#New_Mexico",NC:BP+"#North_Carolina",ND:"https://www.nd.gov/dpi/policyguidelines/north-dakota-k-12-ai-guidance-framework",OH:"https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",OK:BP+"#Oklahoma",OR:BP+"#Oregon",TN:"https://tnscore.org/resources/tennessee-opportunity-for-ai-in-education",UT:BP+"#Utah",VT:"https://static1.squarespace.com/static/64398599b0c21f1705fb8fb3/t/69866f7bf56f56652beb60e8/1770418043581/Vermont+edu-aoe-ai-guidance-for-education.pdf",VA:BP+"#Virginia",WA:BP+"#Washington",WV:BP+"#West_Virginia",WI:BP+"#Wisconsin",WY:BP+"#Wyoming"};
-    DATA.forEach(d=>{d.urgRank=URG[d.urg];});
+    const tbl=document.getElementById('tbl');
     const tb=document.getElementById('tb');
+    const sortStatus=document.getElementById('sort-status');
+    const collator=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
+    const allRows=Array.from(tb.rows);
     let filter='all',q='',sortK='urgRank',sortDesc=true;
     try{const s=JSON.parse(localStorage.getItem('rm_states')||'{}');filter=s.filter||filter;sortK=s.sortK||sortK;sortDesc=s.sortDesc??sortDesc;}catch(e){}
     function save(){try{localStorage.setItem('rm_states',JSON.stringify({filter,sortK,sortDesc}));}catch(e){}}
-    function badge(s){const c=s==='Mandate'?'b-mandate':s==='Guidance'?'b-guidance':'b-emerging';return '<span class="badge '+c+'">'+s+'</span>';}
-    function urgCls(u){return u==='High'?'urg-high':u==='Med'?'urg-med':'urg-low';}
-    function cards(){
-      const m=DATA.filter(d=>d.status==='Mandate').length;
-      const g=DATA.filter(d=>d.status==='Guidance').length;
-      const e=DATA.filter(d=>d.status==='Emerging').length;
-      const h=DATA.filter(d=>d.urg==='High').length;
-      document.getElementById('cards').innerHTML=
-       '<div class="card crim"><div class="n">'+m+'</div><div class="l">Mandate states (law)</div></div>'+
-       '<div class="card"><div class="n">'+g+'</div><div class="l">Guidance states</div></div>'+
-       '<div class="card"><div class="n">'+e+'</div><div class="l">Emerging / limited</div></div>'+
-       '<div class="card crim"><div class="n">'+h+'</div><div class="l">High-urgency (active deadline)</div></div>';
-      document.getElementById('meta').textContent='50 states · '+m+' with binding mandates · '+g+' with voluntary guidance · updated June 2026';
-    }
-    function render(){
-      let rows=DATA.filter(d=>(filter==='all'||d.status===filter));
-      if(q){const t=q.toLowerCase();rows=rows.filter(d=>(d.state+d.abbr+d.req+d.deadline+d.status).toLowerCase().includes(t));}
-      rows.sort((a,b)=>{let x=a[sortK],y=b[sortK];if(typeof x==='string'){x=x.toLowerCase();y=y.toLowerCase();}return (x<y?-1:x>y?1:0)*(sortDesc?-1:1);});
-      tb.innerHTML=rows.map(d=>'<tr>'+
-        '<td class="st">'+d.abbr+'</td>'+
-        '<td>'+d.state+'</td>'+
-        '<td>'+badge(d.status)+'</td>'+
-        '<td class="dl">'+d.deadline+'</td>'+
-        '<td class="req col-hide">'+d.req+'</td>'+
-        '<td>'+(LINKS[d.abbr]?'<a href="'+LINKS[d.abbr]+'" target="_blank" rel="noopener" aria-label="View guidance for '+d.state+' (opens in new tab)" style="color:#A8192E;font-weight:600;text-decoration:none">View &#8599;</a>':'<span style="color:#5A6472">&mdash;</span>')+'</td>'+
-        '<td class="urg '+urgCls(d.urg)+'">'+d.urg+'</td></tr>').join('');
-      
-      // Update dynamic table header sorting aria attributes
-      document.querySelectorAll('#tbl th').forEach(th=>{
-        const isCurrent = th.dataset.k === sortK;
-        th.classList.toggle('sorted', isCurrent);
-        th.classList.toggle('desc', isCurrent && sortDesc);
-        if (th.dataset.k) {
-          th.setAttribute('aria-sort', isCurrent ? (sortDesc ? 'descending' : 'ascending') : 'none');
-        }
-      });
-    }
-    cards();
 
-    function updateFilters() {
+    function reorderRows(orderedRows){
+      const canMove=typeof tb.moveBefore==='function';
+      for(const row of orderedRows){
+        if(canMove)tb.moveBefore(row,null);
+        else tb.appendChild(row);
+      }
+    }
+
+    function applyFilterAndSort(announce){
+      const keyAttr=sortK==='urgRank'?'urgRank':sortK;
+      const th=tbl.tHead.querySelector('th[data-k="'+sortK+'"]');
+      const isNum=th&&th.dataset.type==='number';
+      const dirFactor=sortDesc?-1:1;
+
+      const sorted=allRows.slice().sort((a,b)=>{
+        const av=a.dataset[keyAttr]||'';
+        const bv=b.dataset[keyAttr]||'';
+        if(isNum)return dirFactor*(Number(av)-Number(bv));
+        return dirFactor*collator.compare(av,bv);
+      });
+      reorderRows(sorted);
+
+      const term=q.trim().toLowerCase();
+      let visibleCount=0;
+      for(const row of sorted){
+        const matchFilter=(filter==='all'||row.dataset.status===filter);
+        const hay=(row.dataset.state+' '+row.dataset.abbr+' '+row.dataset.req+' '+row.dataset.deadline+' '+row.dataset.status).toLowerCase();
+        const matchSearch=!term||hay.includes(term);
+        const show=matchFilter&&matchSearch;
+        row.hidden=!show;
+        if(show)visibleCount++;
+      }
+
+      for(const header of tbl.tHead.rows[0].cells){
+        if(header.dataset.k===sortK){
+          header.setAttribute('aria-sort',sortDesc?'descending':'ascending');
+        }else{
+          header.removeAttribute('aria-sort');
+        }
+      }
+
+      if(announce&&sortStatus&&th){
+        const label=th.querySelector('.sort-btn')?.textContent.trim()||sortK;
+        sortStatus.textContent=`Sorted by ${label}, ${sortDesc?'descending':'ascending'}, ${visibleCount} states shown`;
+      }
+    }
+
+    function updateFilters(){
       document.querySelectorAll('.fbtn').forEach(b=>{
-        const active = b.dataset.f === filter;
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        const active=b.dataset.f===filter;
+        b.classList.toggle('active',active);
+        b.setAttribute('aria-pressed',active?'true':'false');
       });
     }
 
     document.getElementById('filters').addEventListener('click',e=>{
-      if(e.target.dataset.f){
-        filter=e.target.dataset.f;
+      const btn=e.target.closest('.fbtn');
+      if(btn&&btn.dataset.f){
+        filter=btn.dataset.f;
         updateFilters();
         save();
-        render();
+        applyFilterAndSort(true);
       }
     });
 
-    document.getElementById('search').addEventListener('input',e=>{q=e.target.value;render();});
+    document.getElementById('search').addEventListener('input',e=>{
+      q=e.target.value;
+      applyFilterAndSort(false);
+    });
 
-    function toggleSort(th){
-      const k=th.dataset.k;
+    function sortByButton(btn){
+      const th=btn.closest('th');
+      const k=th?.dataset.k;
       if(!k)return;
       if(sortK===k)sortDesc=!sortDesc;
       else{sortK=k;sortDesc=(k==='urgRank');}
       save();
-      render();
+      applyFilterAndSort(true);
     }
 
-    // Attach click and keydown sorting listeners to headers
-    document.querySelectorAll('#tbl th').forEach(th=>{
-      if(th.dataset.k){
-        th.addEventListener('click',()=>toggleSort(th));
-        th.addEventListener('keydown',e=>{
-          if(e.key==='Enter' || e.key===' '){
-            e.preventDefault();
-            toggleSort(th);
-          }
-        });
-      }
+    tbl.tHead.addEventListener('click',e=>{
+      const btn=e.target.closest('.sort-btn');
+      if(btn)sortByButton(btn);
     });
 
     updateFilters();
-    render();
+    if(filter!=='all'||sortK!=='urgRank'||!sortDesc){
+      applyFilterAndSort(false);
+    }
     </script>
 </body>
 

@@ -16,6 +16,7 @@
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <meta name="description" content="Why asking LLMs how sure they are is not calibrated truth. An analysis of model scale, statistical uncertainty, and AI verification in K-12 classrooms.">
     <link rel="canonical" href="https://raisemarkai.com/article-confidence-scores.html">
+    <link rel="alternate" type="application/rss+xml" title="RaiseMark Research Briefings" href="https://raisemarkai.com/rss.xml">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
@@ -33,36 +34,83 @@
 
     <!-- Structured Data (JSON-LD Article Schema) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "The Trouble With AI's Confidence Scores",
-      "image": "https://raisemarkai.com/assets/confidence-scores.jpg",
-      "datePublished": "2026-07-29",
-      "dateModified": "2026-09-13",
-      "author": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-          "width": 1024,
-          "height": 558
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "Article",
+            "@id": "https://raisemarkai.com/article-confidence-scores.html#article",
+            "headline": "The Trouble With AI's Confidence Scores",
+            "description": "Why asking LLMs how sure they are is not calibrated truth. An analysis of model scale, statistical uncertainty, and AI verification in K-12 classrooms.",
+            "image": "https://raisemarkai.com/assets/confidence-scores.jpg",
+            "datePublished": "2026-07-29",
+            "dateModified": "2026-09-13",
+            "url": "https://raisemarkai.com/article-confidence-scores.html",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://raisemarkai.com/article-confidence-scores.html"
+            },
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/articles.html#collection"
+            },
+            "author": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Articles",
+                    "item": "https://raisemarkai.com/articles.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "The Trouble With AI's Confidence Scores",
+                    "item": "https://raisemarkai.com/article-confidence-scores.html"
+                }
+            ]
         }
-      },
-      "url": "https://raisemarkai.com/article-confidence-scores.html",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://raisemarkai.com/article-confidence-scores.html"
-      },
-      "description": "Why asking LLMs how sure they are is not calibrated truth. An analysis of model scale, statistical uncertainty, and AI verification in K-12 classrooms."
-    }
+    ]
+}
     </script>
 
     <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
@@ -660,6 +708,7 @@
       <ul style="margin: 0.5rem 0 0 1.25rem; font-size: 0.9rem; line-height: 1.6;">
         <li><a href="article-echo-chamber.html"><strong>The Echo Chamber: LLM Sycophancy &amp; Flawed Verification</strong></a> &mdash; How frontier models validate incorrect user assumptions rather than challenging errors.</li>
         <li><a href="article-lying-mirror.html"><strong>The Lying Mirror: AI Cognitive Biases &amp; Metacognition</strong></a> &mdash; Examining systemic blind spots when AI evaluates its own accuracy.</li>
+        <li><a href="article-negotiating-agents.html"><strong>Chain-Of-Thought Prompting in AI Agent Systems</strong></a> &mdash; How multi-step reasoning prompts behave across task complexity thresholds.</li>
         <li><a href="ai-360-review.html"><strong>AI 360 Review</strong></a> &mdash; Comprehensive institutional audit evaluating model verification and policy safeguards.</li>
       </ul>
     </div>

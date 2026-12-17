@@ -16,6 +16,7 @@
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <meta name="description" content="Teaching students to function in a world with AI means building skills for problems that have no answer key.">
     <link rel="canonical" href="https://raisemarkai.com/article-no-answer-key.html">
+    <link rel="alternate" type="application/rss+xml" title="RaiseMark Research Briefings" href="https://raisemarkai.com/rss.xml">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="article">
@@ -34,34 +35,81 @@
     <!-- Structured Data (JSON-LD Article Schema) -->
     <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Where No Answer Key Exists",
-  "image": "https://raisemarkai.com/assets/no-answer-key.jpg",
-  "datePublished": "2026-12-16",
-  "dateModified": "2026-12-16",
-  "author": {
-    "@type": "Organization",
-    "name": "RaiseMark",
-    "url": "https://raisemarkai.com"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "RaiseMark",
-    "url": "https://raisemarkai.com",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-      "width": 1024,
-      "height": 558
-    }
-  },
-  "url": "https://raisemarkai.com/article-no-answer-key.html",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://raisemarkai.com/article-no-answer-key.html"
-  },
-  "description": "Teaching students to function in a world with AI means building skills for problems that have no answer key."
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "Article",
+            "@id": "https://raisemarkai.com/article-no-answer-key.html#article",
+            "headline": "Where No Answer Key Exists",
+            "description": "Teaching students to function in a world with AI means building skills for problems that have no answer key.",
+            "image": "https://raisemarkai.com/assets/no-answer-key.jpg",
+            "datePublished": "2026-12-16",
+            "dateModified": "2026-12-16",
+            "url": "https://raisemarkai.com/article-no-answer-key.html",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://raisemarkai.com/article-no-answer-key.html"
+            },
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/articles.html#collection"
+            },
+            "author": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Articles",
+                    "item": "https://raisemarkai.com/articles.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Where No Answer Key Exists",
+                    "item": "https://raisemarkai.com/article-no-answer-key.html"
+                }
+            ]
+        }
+    ]
 }
     </script>
 
@@ -584,6 +632,18 @@
       <p>Although these sources did not involve a study of students, they nonetheless contain lessons for what school districts should be doing. Computation and other easily checkable skills are essential, but as machines get better than people in doing them these skills are less valued in people. This kind of shift is not new. During the 300 years before electronic calculators, mathematicians calculated (and checked) log tables by hand, but very few do anything like that today. In a world with AI, framing a good question, deciding what would count as evidence for a proposition and evaluating one’s own unstated assumptions are becoming increasingly important skills for students to develop and for teachers to evaluate.</p>
       <p>Evaluating these soft durable skills is difficult for multiple reasons. Reasonable people can disagree (at least on the margins) about the quality rating of a particular output. And where issues of scoring consistency are present, issues of bias in that scoring are present too. As with the risks of driving a car, even if the risks in scoring durable skills cannot be fully eliminated, they can be minimized by adopting good practices. Districts that take the easy way out by doing the same old thing, just because it is established and easier, will likely fail at teaching the next generation the essential skills needed for living in a world with AI.</p>
     </section>
+
+    <!-- RELATED RESEARCH & DISTRICT GOVERNANCE -->
+    <div class="research-box">
+      <div class="rb-label">Related Research &amp; District Governance</div>
+      <p>Explore companion briefings on AI reasoning limits, instructional readiness, and district governance:</p>
+      <ul style="margin: 0.5rem 0 0 1.25rem; font-size: 0.9rem; line-height: 1.6;">
+        <li><a href="article-negotiating-agents.html"><strong>Chain-Of-Thought Prompting in AI Agent Systems</strong></a> &mdash; What autonomous agent benchmarks reveal about reasoning limits and prompt architecture.</li>
+        <li><a href="article-readiness-mirage.html"><strong>The Readiness Mirage in K-12 Classroom AI</strong></a> &mdash; Why 85% classroom adoption without training leaves districts unprepared.</li>
+        <li><a href="ai-360-review.html"><strong>AI 360 Review</strong></a> &mdash; Diagnostic baseline of classroom AI tools, vendor risk, and district readiness.</li>
+        <li><a href="policy-check-up.html"><strong>K-12 AI Policy Check-Up</strong></a> &mdash; Three-minute benchmark of your district's Acceptable Use Policy.</li>
+      </ul>
+    </div>
 
     <span class="methodology-tag">RaiseThought &middot; December 2026</span>
 

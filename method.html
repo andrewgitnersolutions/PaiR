@@ -37,24 +37,96 @@
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "The RaiseMark Methodology: Compass, Map, Path",
-      "description": "The RaiseMark AI Methodology (Compass, Map, Path) is a structured, three-stage governance framework for K-12 superintendents, cabinets, and school boards to safely audit, regulate, and sustain educational AI adoption.",
-      "publisher": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-          "width": 1024,
-          "height": 558
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://raisemarkai.com/method.html#webpage",
+            "url": "https://raisemarkai.com/method.html",
+            "name": "The RaiseMark Methodology: Compass, Map, Path | RaiseMark",
+            "description": "The RaiseMark AI Methodology (Compass, Map, Path) is a structured, three-stage governance framework for K-12 superintendents, cabinets, and school boards to safely audit, regulate, and sustain educational AI adoption.",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Method",
+                    "item": "https://raisemarkai.com/method.html"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What are the three stages of the RaiseMark Methodology (Compass, Map, Path)?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Compass establishes an evidence-based diagnostic baseline through the AI 360 Review. Map translates those findings into cabinet visioning, Acceptable Use Policy drafting, and school board adoption. Path provides ongoing retainer advisory, vendor vetting, and policy updates."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Why does RaiseMark separate diagnostic auditing, policy development, and ongoing advisory?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keeping diagnostic work separate from policy drafting and ongoing advisory ensures every stage is evaluated on objective evidence rather than a pre-packaged retainer sale. Districts receive uncompromised findings at each milestone."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Does a school district need to commit to all three stages upfront?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Districts typically begin with Compass (the AI 360 Review) and decide whether to proceed to Map or Path only after seeing their district's tool inventory, privacy exposure, and governance roadmap."
+                    }
+                }
+            ]
         }
-      },
-      "url": "https://raisemarkai.com/method.html"
-    }
+    ]
+}
     </script>
 
     <link rel="stylesheet" href="css/global.css">
@@ -636,6 +708,30 @@
                     <p style="margin-bottom: 0;">
                         This structural separation ensures your district receives rigorous, uncompromised analysis at every milestone &mdash; with zero obligation to buy the next stage until you are ready.
                     </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="section section--alt faq-section" aria-labelledby="faq-heading" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-heading">Frequently Asked Questions</h2>
+                    <p>How Compass, Map, and Path structure K-12 AI adoption and governance.</p>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>What are the three stages of the RaiseMark Methodology (Compass, Map, Path)?</summary>
+                        <div class="faq-answer"><p>Compass establishes an evidence-based diagnostic baseline through the AI 360 Review. Map translates those findings into cabinet visioning, Acceptable Use Policy drafting, and school board adoption. Path provides ongoing retainer advisory, vendor vetting, and policy updates.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Why does RaiseMark separate diagnostic auditing, policy development, and ongoing advisory?</summary>
+                        <div class="faq-answer"><p>Keeping diagnostic work separate from policy drafting and ongoing advisory ensures every stage is evaluated on objective evidence rather than a pre-packaged retainer sale. Districts receive uncompromised findings at each milestone.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Does a school district need to commit to all three stages upfront?</summary>
+                        <div class="faq-answer"><p>No. Districts typically begin with Compass (the AI 360 Review) and decide whether to proceed to Map or Path only after seeing their district&#x27;s tool inventory, privacy exposure, and governance roadmap.</p></div>
+                    </details>
                 </div>
             </div>
         </section>

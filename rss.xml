@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RaiseMark Research Briefings &amp; K-12 AI Policy Insights</title>
+    <link>https://raisemarkai.com/articles.html</link>
+    <description>Evidence-based research briefings on K-12 AI governance, Acceptable Use Policies, shadow AI risk, and model reliability from RaiseMark.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <atom:link href="https://raisemarkai.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Where No Answer Key Exists</title>
+      <link>https://raisemarkai.com/article-no-answer-key.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-no-answer-key.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Teaching students to function in a world with AI means building skills for problems that have no answer key.</description>
+    </item>
+    <item>
+      <title>Two-Thirds of App-Store AI Tools Market to Schools, but Fewer Than 3% Protect Student Data</title>
+      <link>https://raisemarkai.com/article-app-store-layer.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-app-store-layer.html</guid>
+      <pubDate>Tue, 08 Sep 2026 12:00:00 +0000</pubDate>
+      <description>One in five K-12 AI tools has no website, bypassing district procurement and filters. Research into 1,455 AI tools reveals the shadow-AI blind spot in schools.</description>
+    </item>
+    <item>
+      <title>The Trouble With AI&#x27;s Confidence Scores</title>
+      <link>https://raisemarkai.com/article-confidence-scores.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-confidence-scores.html</guid>
+      <pubDate>Wed, 29 Jul 2026 12:00:00 +0000</pubDate>
+      <description>Why asking LLMs how sure they are is not calibrated truth. An analysis of model scale, statistical uncertainty, and AI verification in K-12 classrooms.</description>
+    </item>
+    <item>
+      <title>The Readiness Mirage: Why Heavy Classroom AI Use Doesn&#x27;t Mean Teachers Are Ready for It</title>
+      <link>https://raisemarkai.com/article-readiness-mirage.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-readiness-mirage.html</guid>
+      <pubDate>Sat, 27 Jun 2026 12:00:00 +0000</pubDate>
+      <description>Why heavy classroom AI adoption does not mean teachers are ready. An analysis of institutional maturity frameworks and human-centered AI governance in K-12 schools.</description>
+    </item>
+    <item>
+      <title>Mood Swings: How Student Language Steers AI Classroom Responses</title>
+      <link>https://raisemarkai.com/article-mood-swings.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-mood-swings.html</guid>
+      <pubDate>Sun, 12 Apr 2026 12:00:00 +0000</pubDate>
+      <description>How student tone and emotional cues unintentionally manipulate AI classroom responses. Analysis of behavioral drift, prompt sensitivity, and district guardrails.</description>
+    </item>
+    <item>
+      <title>The Lying Mirror: AI Cognitive Biases and Automation Bias in Education</title>
+      <link>https://raisemarkai.com/article-lying-mirror.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-lying-mirror.html</guid>
+      <pubDate>Tue, 24 Mar 2026 12:00:00 +0000</pubDate>
+      <description>How 1980s chess simulations expose the risks of automation bias, cognitive traps, and uncritical AI trust in K-12 classrooms. A RaiseMark research briefing.</description>
+    </item>
+    <item>
+      <title>“What a Great Question!”: How LLM Sycophancy Leads to False Medical Information</title>
+      <link>https://raisemarkai.com/article-echo-chamber.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-echo-chamber.html</guid>
+      <pubDate>Sun, 15 Mar 2026 12:00:00 +0000</pubDate>
+      <description>How conversational AI sycophancy validates flawed premises and generates false medical advice. An analysis of reinforcement learning and student health risks.</description>
+    </item>
+    <item>
+      <title>Chain-Of-Thought Prompting: Insights From AI Agent Competitions</title>
+      <link>https://raisemarkai.com/article-negotiating-agents.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-negotiating-agents.html</guid>
+      <pubDate>Thu, 05 Mar 2026 12:00:00 +0000</pubDate>
+      <description>What 286 autonomous agents in competitive negotiation reveal about chain-of-thought prompting, reasoning models, and K-12 AI system prompt architecture.</description>
+    </item>
+  </channel>
+</rss>
