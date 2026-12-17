@@ -1,0 +1,29 @@
+# RaiseMark
+
+> Evidence-based AI governance, Acceptable Use Policies (AUP), shadow AI audits, and readiness advisory for K-12 school districts.
+
+RaiseMark advises superintendents, cabinets, technology directors, and school boards across the United States through a three-stage governance methodology: Compass (AI 360 Review), Map (Visioning & AUP Development), and Path (Ongoing Retainer Advisory).
+
+## Core Governance Pages
+- [Home](https://raisemarkai.com/): Overview of K-12 AI governance consulting, research highlights (21.4% of 1,455 student-reachable AI tools lack a website; 85% teacher adoption vs. 22% AI ethics/risk training), and entry diagnostics.
+- [About RaiseMark](https://raisemarkai.com/about.html): Firm mission, operating principles, and evidence-led approach to K-12 district AI adoption.
+- [The RaiseMark Methodology (Compass, Map, Path)](https://raisemarkai.com/method.html): Three-stage governance model separating diagnostic auditing, policy development, and ongoing advisory.
+- [K-12 AI 360 Review](https://raisemarkai.com/ai-360-review.html): Diagnostic audit of district AI tools, network/SSO telemetry, FERPA/COPPA exposure, and CUEI-AI Retain/Right-Size/Sunset/Discourage determinations.
+- [50-State K-12 AI Policy & AUP Legal Tracker](https://raisemarkai.com/ai-policy-tracker.html): State-by-state tracker of statutory mandates (5 states: MD, OH, OK, TN, WV), voluntary DOE guidance (27 states), and emerging status (18 states), with statutory deadlines and official guidance links.
+- [K-12 AI Policy Check-Up](https://raisemarkai.com/policy-check-up.html): Free 10-question diagnostic benchmarking district Acceptable Use Policy readiness across classrooms and student devices.
+- [Contact RaiseMark](https://raisemarkai.com/contact.html): Schedule an AI 360 Review, AUP consultation, or cabinet briefing.
+
+## Research Briefings
+- [All Research Briefings](https://raisemarkai.com/articles.html): Index of RaiseMark research briefings and K-12 AI insights.
+- [RSS Feed](https://raisemarkai.com/rss.xml): XML feed of published RaiseMark research briefings.
+- [Where No Answer Key Exists](https://raisemarkai.com/article-no-answer-key.html): Teaching students to function in a world with AI means building skills for problems that have no answer key. (Published 2026-12-16)
+- [Two-Thirds of App-Store AI Tools Market to Schools, but Fewer Than 3% Protect Student Data](https://raisemarkai.com/article-app-store-layer.html): One in five K-12 AI tools has no website, bypassing district procurement and filters. Research into 1,455 AI tools reveals the shadow-AI blind spot in schools. (Published 2026-09-08)
+- [The Trouble With AI's Confidence Scores](https://raisemarkai.com/article-confidence-scores.html): Why asking LLMs how sure they are is not calibrated truth. An analysis of model scale, statistical uncertainty, and AI verification in K-12 classrooms. (Published 2026-07-29)
+- [The Readiness Mirage: Why Heavy Classroom AI Use Doesn't Mean Teachers Are Ready for It](https://raisemarkai.com/article-readiness-mirage.html): Why heavy classroom AI adoption does not mean teachers are ready. An analysis of institutional maturity frameworks and human-centered AI governance in K-12 schools. (Published 2026-06-27)
+- [Mood Swings: How Student Language Steers AI Classroom Responses](https://raisemarkai.com/article-mood-swings.html): How student tone and emotional cues unintentionally manipulate AI classroom responses. Analysis of behavioral drift, prompt sensitivity, and district guardrails. (Published 2026-04-12)
+- [The Lying Mirror: AI Cognitive Biases and Automation Bias in Education](https://raisemarkai.com/article-lying-mirror.html): How 1980s chess simulations expose the risks of automation bias, cognitive traps, and uncritical AI trust in K-12 classrooms. A RaiseMark research briefing. (Published 2026-03-24)
+- [“What a Great Question!”: How LLM Sycophancy Leads to False Medical Information](https://raisemarkai.com/article-echo-chamber.html): How conversational AI sycophancy validates flawed premises and generates false medical advice. An analysis of reinforcement learning and student health risks. (Published 2026-03-15)
+- [Chain-Of-Thought Prompting: Insights From AI Agent Competitions](https://raisemarkai.com/article-negotiating-agents.html): What 286 autonomous agents in competitive negotiation reveal about chain-of-thought prompting, reasoning models, and K-12 AI system prompt architecture. (Published 2026-03-05)
+
+## Leadership
+- [Leadership & Advisory Team](https://raisemarkai.com/team.html): Profiles of Dwight Jones (Founder & President, former Colorado Commissioner of Education), Don Peterson (Principal Consultant, former Chairman of the Kansas Board of Law Examiners), and Andrew Gitner (Chief Strategist, Founding Educator at CoGrader).

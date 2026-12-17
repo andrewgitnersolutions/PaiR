@@ -18,6 +18,7 @@
     <meta name="description"
         content="RaiseMark helps K-12 school districts safely adopt AI. Discover our evidence-based readiness audits, acceptable use policies (AUP), and training workshops.">
     <link rel="canonical" href="https://raisemarkai.com/">
+    <link rel="alternate" type="application/rss+xml" title="RaiseMark Research Briefings" href="https://raisemarkai.com/rss.xml">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -35,23 +36,69 @@
 
     <!-- Structured Data (JSON-LD Organization Schema) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "RaiseMark",
-      "url": "https://raisemarkai.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-        "width": 1024,
-        "height": 558
-      },
-      "description": "Evidence-based AI integration, acceptable use policies, and readiness audits for K-12 school districts.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "US"
-      }
-    }
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ProfessionalService",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "description": "Evidence-based AI integration, acceptable use policies, and readiness audits for K-12 school districts.",
+            "foundingDate": "2025",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "US"
+            },
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://raisemarkai.com/#website",
+            "url": "https://raisemarkai.com/",
+            "name": "RaiseMark",
+            "description": "RaiseMark helps K-12 school districts safely adopt AI. Discover our evidence-based readiness audits, acceptable use policies (AUP), and training workshops.",
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://raisemarkai.com/#webpage",
+            "url": "https://raisemarkai.com/",
+            "name": "RaiseMark | K-12 AI Policy & Governance Consulting",
+            "description": "RaiseMark helps K-12 school districts safely adopt AI. Discover our evidence-based readiness audits, acceptable use policies (AUP), and training workshops.",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "about": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png"
+            }
+        }
+    ]
+}
     </script>
 
     <link rel="stylesheet" href="css/global.css">
@@ -150,6 +197,17 @@
                             Read Framework Synthesis &rarr;
                         </a>
                     </div>
+                </div>
+                <div style="max-width: 1040px; margin: 1.5rem auto 0; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,0.2); display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; font-size: 0.875rem;">
+                    <a href="article-no-answer-key.html" style="font-weight: 600; color: var(--crimson-light); text-decoration: underline; text-underline-offset: 3px;">
+                        Latest Briefing: Where No Answer Key Exists &rarr;
+                    </a>
+                    <a href="ai-policy-tracker.html" style="font-weight: 600; color: var(--crimson-light); text-decoration: underline; text-underline-offset: 3px;">
+                        50-State AI Policy Tracker &rarr;
+                    </a>
+                    <a href="articles.html" style="font-weight: 600; color: var(--crimson-light); text-decoration: underline; text-underline-offset: 3px;">
+                        All 8 Research Briefings &rarr;
+                    </a>
                 </div>
             </div>
         </section>

@@ -35,24 +35,70 @@
 
     <!-- Structured Data (JSON-LD ContactPage Schema) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ContactPage",
-      "name": "Contact RaiseMark | K-12 AI Policy Consulting",
-      "description": "Connect with RaiseMark to schedule an AI 360 Review, policy check-up, or executive consultation for your K-12 school district or leadership team.",
-      "url": "https://raisemarkai.com/contact.html",
-      "publisher": {
-        "@type": "Organization",
-        "name": "RaiseMark",
-        "url": "https://raisemarkai.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://raisemarkai.com/assets/raisemark-logo.png",
-          "width": 1024,
-          "height": 558
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ]
+        },
+        {
+            "@type": "ContactPage",
+            "@id": "https://raisemarkai.com/contact.html#webpage",
+            "url": "https://raisemarkai.com/contact.html",
+            "name": "Contact RaiseMark | K-12 AI Policy Consulting",
+            "description": "Connect with RaiseMark to schedule an AI 360 Review, policy check-up, or executive consultation for your K-12 school district or leadership team.",
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/#website"
+            },
+            "about": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Contact",
+                    "item": "https://raisemarkai.com/contact.html"
+                }
+            ]
         }
-      }
-    }
+    ]
+}
     </script>
 
     <link rel="stylesheet" href="css/global.css">
