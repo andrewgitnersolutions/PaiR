@@ -48,9 +48,20 @@ if [ -n "$UNTRACKED" ]; then
 fi
 
 [ "$(tr -d '[:space:]' < CNAME)" = "raisemarkai.com" ] || fail "CNAME must contain raisemarkai.com."
-for p in index about team method ai-360-review ai-policy-tracker policy-check-up articles contact; do
+for p in index about team method ai-360-review ai-policy-tracker policy-check-up articles articles-archive contact; do
     grep -q '<ul class="nav-links"' "$p.html" || fail "navigation list missing in $p.html."
 done
+
+# --- Move briefings older than 364 days to the archive --------------------------
+if [ "$DRY_RUN" -eq 1 ]; then
+    python3 scripts/archive-articles.py --check
+else
+    python3 scripts/archive-articles.py
+    ARCHIVE_FILES=(articles.html articles-archive.html sitemap.xml)
+    if ! git diff --quiet -- "${ARCHIVE_FILES[@]}"; then
+        git commit -q -m "chore: move articles older than 364 days to the archive" -- "${ARCHIVE_FILES[@]}"
+    fi
+fi
 
 COMMIT="$(git rev-parse --short HEAD)"
 
