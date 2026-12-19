@@ -5,8 +5,22 @@
     <link>https://raisemarkai.com/articles.html</link>
     <description>Evidence-based research briefings on K-12 AI governance, Acceptable Use Policies, shadow AI risk, and model reliability from RaiseMark.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://raisemarkai.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google, Schools and AI Search: What Happened and What Comes Next</title>
+      <link>https://raisemarkai.com/article-google-search-ai-timeline.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/article-google-search-ai-timeline.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <description>How Google went from telling schools they couldn&#x27;t have Search without AI to promising an AI-free version, and what districts still don&#x27;t know.</description>
+    </item>
+    <item>
+      <title>How to Block Google AI Search on School Devices</title>
+      <link>https://raisemarkai.com/block-google-ai-search.html</link>
+      <guid isPermaLink="true">https://raisemarkai.com/block-google-ai-search.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Four ways K-12 districts can block Google AI Overviews and AI Mode while keeping Google Search, including a free, open-source Chrome extension.</description>
+    </item>
     <item>
       <title>Where No Answer Key Exists</title>
       <link>https://raisemarkai.com/article-no-answer-key.html</link>

@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZL8Q68XWCF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-ZL8Q68XWCF');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Block Google AI Search on School Devices | RaiseMark</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <meta name="description" content="Four ways K-12 districts can block Google AI Overviews and AI Mode while keeping Google Search, including a free, open-source Chrome extension.">
+    <link rel="canonical" href="https://raisemarkai.com/block-google-ai-search.html">
+    <link rel="alternate" type="application/rss+xml" title="RaiseMark Research Briefings" href="https://raisemarkai.com/rss.xml">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://raisemarkai.com/block-google-ai-search.html">
+    <meta property="og:title" content="How to Block Google AI Search on School Devices | RaiseMark">
+    <meta property="og:description" content="Four ways K-12 districts can block Google AI Overviews and AI Mode while keeping Google Search, including a free, open-source Chrome extension.">
+    <meta property="og:image" content="https://raisemarkai.com/assets/block-google-ai-search.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://raisemarkai.com/block-google-ai-search.html">
+    <meta name="twitter:title" content="How to Block Google AI Search on School Devices | RaiseMark">
+    <meta name="twitter:description" content="Four ways K-12 districts can block Google AI Overviews and AI Mode while keeping Google Search, including a free, open-source Chrome extension.">
+    <meta name="twitter:image" content="https://raisemarkai.com/assets/block-google-ai-search.jpg">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://raisemarkai.com/#organization",
+            "name": "RaiseMark",
+            "alternateName": "RaiseMark AI",
+            "url": "https://raisemarkai.com/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://raisemarkai.com/assets/raisemark-logo.png",
+                "width": 1024,
+                "height": 558
+            },
+            "foundingDate": "2025",
+            "areaServed": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "knowsAbout": [
+                "K-12 AI Governance",
+                "School District Acceptable Use Policies",
+                "Student Data Privacy (FERPA and COPPA)",
+                "K-12 AI Readiness Audits",
+                "Shadow AI Detection",
+                "Educational AI Risk Management"
+            ],
+            "sameAs": [
+                "https://www.linkedin.com/company/raisemark-ai/"
+            ]
+        },
+        {
+            "@type": "Article",
+            "@id": "https://raisemarkai.com/block-google-ai-search.html#article",
+            "headline": "How to Block Google AI Search on School Devices",
+            "description": "Four ways K-12 districts can block Google AI Overviews and AI Mode while keeping Google Search, including a free, open-source Chrome extension.",
+            "image": "https://raisemarkai.com/assets/block-google-ai-search.jpg",
+            "datePublished": "2026-12-19",
+            "dateModified": "2026-12-19",
+            "url": "https://raisemarkai.com/block-google-ai-search.html",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://raisemarkai.com/block-google-ai-search.html"
+            },
+            "isPartOf": {
+                "@id": "https://raisemarkai.com/articles.html#collection"
+            },
+            "author": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "publisher": {
+                "@id": "https://raisemarkai.com/#organization"
+            },
+            "citation": [
+                "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+                "https://finance.yahoo.com/technology/ai/articles/securly-blocks-google-ai-mode-004800892.html",
+                "https://finance.yahoo.com/technology/ai/articles/goguardian-introduces-google-search-controls-113000025.html",
+                "https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/deploy-duckduckgo",
+                "https://brave.com/blog/search-subdomains",
+                "https://github.com/jimrtyler/hide-ai-overview",
+                "https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way",
+                "https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/docs/02-ARCHITECTURE.md",
+                "https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/PRIVACY.md",
+                "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+            ]
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://raisemarkai.com/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Articles",
+                    "item": "https://raisemarkai.com/articles.html"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "How to Block Google AI Search on School Devices",
+                    "item": "https://raisemarkai.com/block-google-ai-search.html"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --navy: #1B3A6B;
+        --navy-deep: #0f2448;
+        --navy-mid: #2c5499;
+        --navy-light: #e8eef8;
+        --navy-pale: #f2f5fb;
+        --crimson: #B22234;
+        --crimson-bright: #cc2a3f;
+        --crimson-pale: #fdf0f2;
+        --white: #ffffff;
+        --off-white: #f8f9fc;
+        --border: #d0daea;
+        --border-dark: #b0bdd4;
+        --text: #141e30;
+        --text-mid: #2d3f60;
+        --text-soft: #5a6d8a;
+        --sidebar-width: 240px;
+        --content-max: 740px;
+        --serif: 'Libre Baskerville', Georgia, serif;
+        --sans: 'Source Sans 3', system-ui, sans-serif;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      .skip-link { position: absolute; top: -100px; left: 16px; z-index: 2000; background: var(--navy); color: #fff; padding: 12px 20px; font-family: var(--sans); font-weight: 600; text-decoration: none; }
+      .skip-link:focus { top: 0; }
+      @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+      body {
+        background: var(--off-white);
+        color: var(--text);
+        font-family: var(--serif);
+        font-size: 17px;
+        line-height: 1.78;
+        font-weight: 400;
+      }
+
+      /* ─── Top Bar / Masthead ───────────────────── */
+      .masthead {
+        background: var(--navy-deep);
+        border-bottom: 3px solid var(--crimson);
+        padding: 0 24px;
+      }
+
+      .masthead-inner {
+        max-width: 1140px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+      }
+
+      .masthead-logo {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-decoration: none;
+      }
+
+      .masthead-tagline {
+        font-family: var(--sans);
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,0.72);
+        border-left: 1px solid rgba(255,255,255,0.15);
+        padding-left: 14px;
+      }
+
+      .masthead-section {
+        font-family: var(--sans);
+        font-size: 11px;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--white);
+        font-weight: 600;
+      }
+
+      /* ─── Layout ─────────────────────────────── */
+      .page-wrap {
+        display: flex;
+        max-width: 1140px;
+        margin: 0 auto;
+        padding: 56px 24px 80px;
+        gap: 52px;
+        align-items: flex-start;
+      }
+
+      .main-col {
+        flex: 1;
+        min-width: 0;
+        max-width: var(--content-max);
+      }
+
+      /* ─── Sidebar ────────────────────────────── */
+      .sidebar {
+        width: var(--sidebar-width);
+        flex-shrink: 0;
+        position: sticky;
+        top: 32px;
+      }
+
+      .sidebar-inner {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--navy);
+        box-shadow: 0 2px 12px rgba(27,58,107,0.07);
+      }
+
+      .sidebar-header {
+        background: var(--navy);
+        padding: 10px 16px;
+      }
+
+      .sidebar-label {
+        font-family: var(--sans);
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: rgba(255,255,255,0.7);
+        display: block;
+      }
+
+      .sidebar-logo-small {
+        margin-top: 4px;
+        font-family: var(--sans);
+        font-size: 14px;
+        font-weight: 700;
+        color: white;
+        letter-spacing: 0.03em;
+      }
+
+      .sidebar nav { padding: 8px 0; }
+
+      .sidebar nav a {
+        display: block;
+        color: var(--text-mid);
+        text-decoration: none;
+        padding: 7px 16px;
+        font-size: 12.5px;
+        line-height: 1.4;
+        transition: all 0.15s;
+        font-family: var(--sans);
+        font-weight: 400;
+        border-left: 3px solid transparent;
+      }
+
+      .sidebar nav a:hover {
+        color: var(--navy);
+        background: var(--navy-pale);
+        border-left-color: var(--navy-mid);
+      }
+
+      .sidebar nav a.active {
+        color: var(--crimson);
+        background: var(--crimson-pale);
+        border-left-color: var(--crimson);
+        font-weight: 600;
+      }
+
+      .sidebar-divider {
+        height: 1px;
+        background: var(--border);
+        margin: 4px 16px;
+      }
+
+      /* ─── Article Header ─────────────────────── */
+      .article-header {
+        margin-bottom: 44px;
+        padding-bottom: 32px;
+        border-bottom: 2px solid var(--navy);
+      }
+
+      .kicker {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--sans);
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--white);
+        background: var(--crimson);
+        padding: 4px 10px;
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        font-family: var(--serif);
+        font-size: clamp(1.9rem, 4.2vw, 2.9rem);
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--navy-deep);
+        margin-bottom: 14px;
+        letter-spacing: -0.01em;
+      }
+
+      .subtitle {
+        font-family: var(--sans);
+        font-size: 1.05rem;
+        color: var(--text-mid);
+        font-weight: 300;
+        font-style: italic;
+        line-height: 1.5;
+        margin-bottom: 18px;
+      }
+
+      .byline {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--sans);
+        font-size: 12.5px;
+        color: var(--text-soft);
+        font-weight: 400;
+        letter-spacing: 0.04em;
+      }
+
+      .byline-dot {
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: var(--crimson);
+        display: inline-block;
+      }
+
+      /* ─── Body Typography ────────────────────── */
+      .main-col p {
+        margin-bottom: 1.3em;
+        font-weight: 400;
+        color: var(--text);
+      }
+
+      .main-col section:first-of-type p:first-of-type::first-letter {
+        font-family: var(--serif);
+        font-size: 4rem;
+        font-weight: 700;
+        float: left;
+        line-height: 0.78;
+        margin: 6px 8px -4px 0;
+        color: var(--navy);
+      }
+
+      h2 {
+        font-family: var(--serif);
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--navy-deep);
+        margin: 2.8em 0 0.65em;
+        line-height: 1.2;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      strong { font-weight: 700; color: var(--navy-deep); }
+      em { font-style: italic; }
+
+      a { color: var(--crimson); text-decoration: underline; text-underline-offset: 2px; }
+      a:hover { color: var(--crimson-bright); }
+
+      ul { padding-left: 1.3em; margin-bottom: 1.3em; }
+      li { margin-bottom: 0.5em; }
+
+      /* ─── Pullquote ──────────────────────────── */
+      .pullquote {
+        border-left: 4px solid var(--crimson);
+        padding: 16px 20px;
+        margin: 2em 0;
+        background: var(--navy-pale);
+        border-right: 1px solid var(--border);
+        font-family: var(--serif);
+        font-size: 1.1rem;
+        font-style: italic;
+        color: var(--navy-deep);
+        line-height: 1.6;
+      }
+
+      /* ─── Table ──────────────────────────────── */
+      .table-wrap {
+        overflow-x: auto;
+        margin: 2em 0;
+        border: 1px solid var(--border);
+        box-shadow: 0 2px 8px rgba(27,58,107,0.06);
+      }
+
+      table { width: 100%; border-collapse: collapse; font-size: 0.86rem; line-height: 1.45; }
+
+      th {
+        background: var(--navy-deep);
+        color: var(--white);
+        font-family: var(--sans);
+        font-weight: 600;
+        font-size: 0.77rem;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        padding: 11px 14px;
+        text-align: left;
+      }
+
+      th:first-child { border-left: 3px solid var(--crimson); }
+
+      td {
+        padding: 9px 14px;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+        color: var(--text-mid);
+        font-family: var(--sans);
+      }
+
+      tr:nth-child(even) td { background: var(--navy-pale); }
+      tr:hover td { background: #e4eaf5; }
+
+      /* ─── Caution / Callout ─────────────────── */
+      .caution {
+        background: #fffbf0;
+        border: 1px solid #e8d49a;
+        border-left: 3px solid #c8960a;
+        padding: 18px 20px;
+        margin: 2em 0;
+        font-size: 0.88rem;
+        color: #5a4400;
+        font-family: var(--sans);
+        line-height: 1.6;
+      }
+
+      .caution strong { color: #5a4400; }
+
+      /* ─── Footnote marks ─────────────────────── */
+      .footnote-mark {
+        font-size: 0.7rem;
+        vertical-align: super;
+        line-height: 0;
+        color: var(--crimson);
+        font-family: var(--sans);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .footnote-mark:hover { color: var(--navy); }
+
+      /* ─── Footnotes Section ──────────────────── */
+      .footnotes-section {
+        margin-top: 60px;
+        padding-top: 24px;
+        border-top: 2px solid var(--border);
+        font-size: 0.83rem;
+        color: var(--text-mid);
+        font-family: var(--sans);
+      }
+
+      .footnotes-section h2 {
+        font-size: 0.8rem;
+        border-bottom: none;
+        margin: 0 0 16px;
+        font-style: normal;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--text-soft);
+        padding: 0;
+      }
+
+      .footnotes-section ol { padding-left: 20px; }
+      .footnotes-section li { margin-bottom: 8px; line-height: 1.55; }
+      .footnotes-section a { font-size: 0.8rem; word-break: break-all; }
+
+      /* ─── Methodology Tag ────────────────────── */
+      .methodology-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 48px;
+        font-family: var(--sans);
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--white);
+        background: var(--navy);
+        padding: 7px 14px;
+      }
+
+      .methodology-tag::before {
+        content: '';
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--crimson);
+        display: inline-block;
+        flex-shrink: 0;
+      }
+
+      /* ─── Responsive ─────────────────────────── */
+      @media (max-width: 900px) {
+        .sidebar { display: none; }
+        .page-wrap { padding: 36px 18px 60px; }
+      }
+
+      @media (max-width: 600px) {
+        body { font-size: 15.5px; }
+        h1 { font-size: 1.8rem; }
+        h2 { font-size: 1.3rem; }
+      }
+
+      .section-anchor { scroll-margin-top: 24px; }
+
+      /* ─── Research Box ───────────────────────── */
+      .research-box {
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--navy);
+        padding: 18px 20px;
+        margin: 2em 0;
+        box-shadow: 0 1px 8px rgba(27,58,107,0.06);
+      }
+
+      .research-box .rb-label {
+        font-family: var(--sans);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--navy);
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .research-box .rb-label::before {
+        content: '';
+        display: inline-block;
+        width: 12px;
+        height: 3px;
+        background: var(--crimson);
+        border-radius: 2px;
+      }
+
+      .research-box p {
+        margin-bottom: 0.5em;
+        font-size: 0.92rem;
+        color: var(--text-mid);
+      }
+
+      /* ─── Guide and timeline additions ───────── */
+      .main-col section { scroll-margin-top: 24px; }
+      .tbl td, .tbl th { text-align: left; vertical-align: top; }
+      .tbl td { font-weight: 400; color: var(--text); font-size: 0.95rem; }
+      .tbl tbody th { background: transparent; color: var(--navy-deep); font-size: 0.95rem; letter-spacing: 0; text-transform: none; border-bottom: 1px solid var(--border); border-left: 3px solid var(--navy); }
+      .tbl tbody tr:nth-child(even) th { background: var(--navy-pale); }
+      .steps { padding-left: 1.4em; margin-bottom: 1.3em; }
+      .main-col code { font-size: 0.9em; overflow-wrap: anywhere; }
+      .flow { list-style: none; padding: 0; margin: 2em 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; font-family: var(--sans); line-height: 1.5; }
+      .flow li { position: relative; background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--navy); padding: 16px; margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 1rem; }
+      .flow li:not(:last-child)::after { content: "\2192"; position: absolute; right: -27px; top: 50%; transform: translateY(-50%); font-size: 1.35rem; color: var(--crimson); }
+      .flow-step { font-size: 0.875rem; font-weight: 700; color: var(--crimson); }
+      .callout-note { background: var(--crimson-pale); border-left: 4px solid var(--crimson); padding: 16px 20px; margin: 1.5em 0; }
+      .fig { margin: 2em 0; }
+      .fig img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+      .fig figcaption { font-family: var(--sans); font-size: 0.9rem; color: var(--text-soft); margin-top: 8px; }
+      .tl { list-style: none; padding: 0 0 0 24px; border-left: 3px solid var(--border-dark); margin: 1.5em 0 1.5em 6px; }
+      .tl > li { position: relative; margin-bottom: 2em; }
+      .tl > li::before { content: ""; position: absolute; left: -32px; top: 8px; width: 13px; height: 13px; border-radius: 50%; background: var(--crimson); }
+      .tl h3 { font-size: 1.1rem; line-height: 1.4; color: var(--navy-deep); margin-bottom: 0.4em; }
+      .tl p { margin-bottom: 0.6em; }
+      .main-col p.disclaimer { font-family: var(--sans); font-size: 0.9rem; color: var(--text-soft); margin-top: 24px; }
+      @media (max-width: 700px) {
+        .flow { grid-template-columns: 1fr; }
+        .flow li:not(:last-child)::after { content: "\2193"; right: auto; left: 50%; top: auto; bottom: -33px; transform: translateX(-50%); }
+        .tbl:has(thead) { min-width: 480px; }
+      }
+    </style>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ─── MASTHEAD ─── -->
+<header class="masthead">
+  <div class="masthead-inner">
+    <a href="./" class="masthead-logo">
+        <img src="assets/raisemark-logo.png" alt="The RaiseMark logo in deep navy bold lettering, with the lowercase i rendered in crimson including an oversized circular dot, above the tagline A Higher Standard in navy spaced capitals." width="70" height="38" fetchpriority="high">
+        <span class="masthead-tagline">A Higher Standard</span>
+      </a>
+    <span class="masthead-section">District Guide</span>
+  </div>
+</header>
+
+<div class="page-wrap">
+
+  <!-- ─── SIDEBAR ─── -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <div class="sidebar-header">
+        <span class="sidebar-label">In This Article</span>
+        <div class="sidebar-logo-small">RaiseMark</div>
+      </div>
+      <nav id="toc">
+        <a href="#introduction" class="toc-link active">Introduction</a>
+        <div class="sidebar-divider"></div>
+        <a href="#options" class="toc-link">Four Ways to Block It</a>
+        <div class="sidebar-divider"></div>
+        <a href="#why" class="toc-link">Why We Built One</a>
+        <div class="sidebar-divider"></div>
+        <a href="#at-a-glance" class="toc-link">The Extension at a Glance</a>
+        <div class="sidebar-divider"></div>
+        <a href="#how-it-works" class="toc-link">How It Works</a>
+        <div class="sidebar-divider"></div>
+        <a href="#privacy" class="toc-link">Student Privacy</a>
+        <div class="sidebar-divider"></div>
+        <a href="#limits" class="toc-link">What to Know First</a>
+        <div class="sidebar-divider"></div>
+        <a href="#setup" class="toc-link">How to Set It Up</a>
+        <div class="sidebar-divider"></div>
+        <a href="#when-to-switch" class="toc-link">When to Switch to Google</a>
+        <div class="sidebar-divider"></div>
+        <a href="#stay-informed" class="toc-link">Stay Informed</a>
+        <div class="sidebar-divider"></div>
+        <a href="articles.html" style="font-weight: 600; color: var(--navy);">&larr; Back to Articles</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- ─── MAIN CONTENT ─── -->
+  <main class="main-col" id="main-content">
+
+    <header class="article-header">
+      <div class="kicker">District Guide</div>
+      <h1>How to Block Google AI Search on School Devices</h1>
+      <p class="subtitle">Four ways to turn off AI Overviews and AI Mode while keeping Google Search, including a free, open-source extension from RaiseMark.</p>
+      <div class="byline">
+        December 2026
+        <span class="byline-dot"></span>
+        Last updated December 19, 2026
+        <span class="byline-dot"></span>
+        RaiseMark &mdash; A Higher Standard
+      </div>
+    </header>
+
+    <div style="text-align: center; margin: 2rem 0;">
+      <img src="assets/block-google-ai-search.jpg" alt="White outlines of a search results page on navy, with an empty dashed box where the AI answer would be" width="1376" height="768" fetchpriority="high" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    </div>
+
+    <section id="introduction" class="section-anchor">
+      <p>Schools can keep Google Search and block AI Overviews and AI Mode. Google has promised its own control for schools &ldquo;in the coming months.&rdquo;<a href="#fn-1" class="footnote-mark" aria-label="Source 1">1</a> Until it arrives, a district can use its web filter, switch search engines, or install a browser extension.</p>
+      <p>This guide covers all four options, including the free extension we built to fill the gap. If you came here for the extension itself, start with <a href="#at-a-glance">the extension at a glance</a>.</p>
+    </section>
+
+    <section id="options" class="section-anchor">
+      <h2>Four Ways to Block Google&rsquo;s AI Search Features</h2>
+      <p>Start with what you already have. If your district pays for a web filter, check its settings before you add anything new.</p>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead><tr><th scope="col">Option</th><th scope="col">Good fit when</th><th scope="col">Check first</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Google&rsquo;s own control</th><td>It appears in your Admin Console. We expect this to become the best long-term choice.</td><td>Google hasn&rsquo;t given a release date. Look for a setting that offers a &ldquo;Web&rdquo; version of Search.<a href="#fn-1" class="footnote-mark" aria-label="Source 1">1</a></td></tr>
+            <tr><th scope="row">Your current web filter</th><td>You already use one with this feature. Securly<a href="#fn-2" class="footnote-mark" aria-label="Source 2">2</a> and GoGuardian<a href="#fn-3" class="footnote-mark" aria-label="Source 3">3</a> have both announced controls.</td><td>Whether your plan includes it, whether it&rsquo;s switched on, and whether you can set it by grade.</td></tr>
+            <tr><th scope="row">A different search engine</th><td>You&rsquo;re ready to move students off Google Search. DuckDuckGo<a href="#fn-4" class="footnote-mark" aria-label="Source 4">4</a> and Brave<a href="#fn-5" class="footnote-mark" aria-label="Source 5">5</a> both offer AI-free versions with strict safe search.</td><td>Whether your filtering, student safety alerts and reports still work, and how you&rsquo;ll stop students from switching back.</td></tr>
+            <tr><th scope="row">A browser extension</th><td>You want to keep Google Search and need something now. Ours is free, and so is Hide AI Overview, from a Michigan district&rsquo;s technology director.<a href="#fn-6" class="footnote-mark" aria-label="Source 6">6</a></td><td>Who fixes it when Google changes its pages, what data it can reach, and whether students can turn it off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="why" class="section-anchor">
+      <h2>Why We Built One</h2>
+      <p>In November, Google told schools that turning off its AI features would mean losing Google Search too.<a href="#fn-7" class="footnote-mark" aria-label="Source 7">7</a> In December, it <a href="article-google-search-ai-timeline.html">changed course</a>. Districts still have to make decisions about the months in between.</p>
+      <p>We think those decisions belong to districts and the communities they serve. A second grader learning to read a list of sources and a senior critiquing an AI answer need different things. Every district should be able to protect the time students spend thinking for themselves, and open up access when it fits the grade and the lesson.</p>
+      <p>That shouldn&rsquo;t depend on the size of a district&rsquo;s budget. So we made the extension free and published its code.</p>
+    </section>
+
+    <section id="at-a-glance" class="section-anchor">
+      <h2>The Extension at a Glance</h2>
+      <div class="table-wrap">
+        <table class="tbl">
+          <tbody>
+            <tr><th scope="row">Name</th><td>RaiseMark: AI Search Controls for K-12</td></tr>
+            <tr><th scope="row">What it does</th><td>Hides AI Overviews and AI Mode on Google Search, with settings for each student group</td></tr>
+            <tr><th scope="row">Who it&rsquo;s for</th><td>K-12 districts that manage Chrome through the Google Admin Console</td></tr>
+            <tr><th scope="row">Cost</th><td>Free, with no paid version</td></tr>
+            <tr><th scope="row">Student data</th><td>None collected. Nothing leaves the device.</td></tr>
+            <tr><th scope="row">Requires</th><td>Chrome or ChromeOS 134 or later (138 or later recommended)</td></tr>
+            <tr><th scope="row">Install</th><td><a href="https://chromewebstore.google.com/detail/raisemark-ai-search-contr/dajhiagnoeihacmlcdlclkmglffdgefc" target="_blank" rel="noopener">Chrome Web Store</a></td></tr>
+            <tr><th scope="row">Code</th><td><a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard" target="_blank" rel="noopener">GitHub</a>, under the MIT License</td></tr>
+            <tr><th scope="row">Help</th><td><a href="mailto:info@raisemarkai.com">info@raisemarkai.com</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section-anchor">
+      <h2>How the Extension Works</h2>
+      <p>You install the extension from the Google Admin Console and choose the settings for each student organizational unit (OU). Chrome delivers them to the device.</p>
+      <ol class="flow" aria-label="How a district setting reaches a student's search">
+        <li><span class="flow-step">1. Admin Console</span><strong>You choose the settings</strong><span>Pick what each OU can see. Our generator writes the settings for K&ndash;2, 3&ndash;5, 6&ndash;8 and 9&ndash;12.</span></li>
+        <li><span class="flow-step">2. Managed Chrome</span><strong>Chrome applies them</strong><span>The extension reads your settings on the device. There is no RaiseMark server for it to contact.</span></li>
+        <li><span class="flow-step">3. Google Search</span><strong>Two layers do the work</strong><span>Chrome redirects AI Mode links to ordinary search. The extension then hides AI features on the page.</span></li>
+      </ol>
+      <p><strong>Layer one: redirects.</strong> When a student opens an AI Mode link, Chrome sends them to ordinary Google results before the page loads, and keeps their search where it can. You can also limit an OU to Google&rsquo;s plain &ldquo;Web&rdquo; results.</p>
+      <p><strong>Layer two: hiding.</strong> On standard results pages, the extension finds AI Overviews, AI Mode buttons and similar features, and hides them. A built-in check protects ordinary search results from being hidden by mistake. Google may still generate the overview; the student just doesn&rsquo;t see it.</p>
+      <p><strong>If a setting is missing.</strong> If your settings haven&rsquo;t arrived or contain an error, every AI protection stays on.</p>
+      <p>These are the presets we suggest. Change any of them to match your policy.</p>
+      <div class="table-wrap">
+        <table class="tbl">
+          <thead><tr><th scope="col">Grades</th><th scope="col">AI Overviews</th><th scope="col">AI Mode</th><th scope="col">Web results only</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">K&ndash;2 and 3&ndash;5</th><td>Hidden</td><td>Blocked</td><td>Yes</td></tr>
+            <tr><th scope="row">6&ndash;8</th><td>Hidden</td><td>Blocked</td><td>No</td></tr>
+            <tr><th scope="row">9&ndash;12</th><td>Shown</td><td>Blocked</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="fig">
+        <img src="assets/search-controls-policy-generator.png" alt="The extension's policy generator, with separate settings for grades K-2, 3-5, 6-8 and 9-12 side by side" loading="lazy">
+        <figcaption>The policy generator creates the settings that you paste into the Admin Console.</figcaption>
+      </figure>
+      <p>The full technical design is in our public architecture document.<a href="#fn-8" class="footnote-mark" aria-label="Source 8">8</a></p>
+    </section>
+
+    <section id="privacy" class="section-anchor">
+      <h2>Student Privacy</h2>
+      <ul>
+        <li><strong>No student data is collected.</strong> Searches, web addresses and page content are never stored or sent.<a href="#fn-9" class="footnote-mark" aria-label="Source 9">9</a></li>
+        <li><strong>Nothing leaves the device.</strong> The extension keeps simple counts, such as how many overviews it has hidden, on the device so your IT team can troubleshoot.</li>
+        <li><strong>It only runs on google.com.</strong> It asks Chrome for two permissions: one to store settings and counts on the device, and one to redirect links on google.com. It can&rsquo;t see other websites or browsing history.</li>
+        <li><strong>You can check all of this.</strong> The <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard" target="_blank" rel="noopener">code is public</a>. You can also read the <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/PRIVACY.md" target="_blank" rel="noopener">privacy policy</a> or <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/security/policy" target="_blank" rel="noopener">report a security concern privately</a>.</li>
+      </ul>
+    </section>
+
+    <section id="limits" class="section-anchor">
+      <h2>What to Know Before You Use It</h2>
+      <!-- REMOVE this callout once tests M-01 to M-05 pass on a managed device. -->
+      <div class="callout-note"><strong>Start with a small test OU.</strong> Our automated tests pass, and we checked the main protections on live Google Search. We haven&rsquo;t yet confirmed a forced installation on a school-managed device.</div>
+      <ul>
+        <li><strong>Google can change its pages at any time.</strong> A hidden feature may reappear until we publish an update.</li>
+        <li><strong>It covers managed Chrome only.</strong> It doesn&rsquo;t reach other browsers, personal devices, Incognito windows or Guest mode. The setup guide explains how to close those last two gaps.</li>
+        <li><strong>It doesn&rsquo;t block the Gemini app.</strong> Google has a separate Admin Console setting for that.</li>
+        <li><strong>It isn&rsquo;t a web filter.</strong> Keep the one you have.</li>
+        <li><strong>It supports English and Spanish</strong> versions of Google Search. In other languages, some AI features may still show.</li>
+      </ul>
+    </section>
+
+    <section id="setup" class="section-anchor">
+      <h2>How to Set It Up</h2>
+      <ol class="steps">
+        <li><strong>Turn off Chrome&rsquo;s own AI Mode buttons.</strong> In the Admin Console, go to Devices &rarr; Chrome &rarr; Settings &rarr; Users &amp; browsers. Set <em>Google AI Mode integrations</em> to <em>Do not allow AI Mode integrations</em>.</li>
+        <li><strong>Add the extension to a test OU.</strong> Go to Devices &rarr; Chrome &rarr; Apps &amp; extensions, add it from the <a href="https://chromewebstore.google.com/detail/raisemark-ai-search-contr/dajhiagnoeihacmlcdlclkmglffdgefc" target="_blank" rel="noopener">Chrome Web Store</a>, and choose <em>Force install</em>. Check that the ID is <code>dajhiagnoeihacmlcdlclkmglffdgefc</code>.</li>
+        <li><strong>Paste your settings</strong> for that OU into <em>Policy for extensions</em>.</li>
+        <li><strong>Test on a student device.</strong> Try an ordinary search, an AI Mode link and the Images tab.</li>
+        <li><strong>Add the other grades</strong> once the test group works as expected.</li>
+      </ol>
+      <p>The <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/docs/04-ADMIN-DEPLOYMENT-RUNBOOK.md" target="_blank" rel="noopener">full setup guide</a> has ready-made settings for each grade band and a testing checklist.</p>
+      <p>If an AI feature reappears, email <a href="mailto:info@raisemarkai.com">info@raisemarkai.com</a> and describe what you see. Please leave out student names and searches. Fixes reach devices through normal Chrome updates.</p>
+    </section>
+
+    <section id="when-to-switch" class="section-anchor">
+      <h2>When to Switch to Google&rsquo;s Control</h2>
+      <p>Our extension is meant to be temporary. Google can maintain its own control as Search changes, while we can only respond after the fact. Once Google&rsquo;s version works for your district, we recommend using it.</p>
+      <p>Google says administrators will be able to choose a version of Search without AI Overviews, AI Mode or Lens for groups such as a grade level.<a href="#fn-1" class="footnote-mark" aria-label="Source 1">1</a> The Federal Trade Commission&rsquo;s proposed order would also bar Google from charging schools more for choosing it.<a href="#fn-10" class="footnote-mark" aria-label="Source 10">10</a></p>
+      <p>Switch when all of these are true:</p>
+      <ul>
+        <li>The setting appears in your own Admin Console.</li>
+        <li>You can apply it to the student groups you need.</li>
+        <li>In a test OU without our extension, AI Overviews and AI Mode stay off, including when a student opens an AI Mode link directly.</li>
+        <li>You know what the setting does by default for new OUs.</li>
+      </ul>
+      <p>Then turn on Google&rsquo;s setting, confirm it on student devices, and remove our extension. We&rsquo;ll update this page when the control arrives.</p>
+    </section>
+
+    <section id="stay-informed" class="section-anchor">
+      <h2>Hear About the Next Change Early</h2>
+      <p>A change like Google&rsquo;s November decision shouldn&rsquo;t reach a district through the news. RaiseMark&rsquo;s <a href="method.html">ongoing membership</a> includes an advisory retainer and quarterly updates. The updates cover product changes like this one, Admin Console security settings worth checking against your policies, and wider trends in K-12 AI.</p>
+      <p>The extension is free whether or not you&rsquo;re a member. To ask about membership, visit <a href="contact.html">our contact page</a>.</p>
+    </section>
+
+    <div class="research-box">
+      <div class="rb-label">Related Research &amp; District Governance</div>
+      <p>More on Google&rsquo;s decision and on governing AI in your district:</p>
+      <ul style="margin: 0.5rem 0 0 1.25rem; font-size: 0.9rem; line-height: 1.6;">
+        <li><a href="article-google-search-ai-timeline.html"><strong>Google, Schools and AI Search</strong></a> &mdash; A sourced timeline of what Google told schools, and what changed.</li>
+        <li><a href="article-app-store-layer.html"><strong>Two-Thirds of App-Store AI Tools Market to Schools</strong></a> &mdash; The AI tools that reach students without passing through a district filter.</li>
+        <li><a href="policy-check-up.html"><strong>K-12 AI Policy Check-Up</strong></a> &mdash; A short, free check of your district&rsquo;s Acceptable Use Policy.</li>
+      </ul>
+    </div>
+
+    <span class="methodology-tag">District Guide &middot; December 2026</span>
+
+    <section class="footnotes-section">
+      <h2>Notes &amp; Sources</h2>
+      <ol>
+        <li id="fn-1">Chris Phillips, &ldquo;Providing schools and parents controls for AI products,&rdquo; Google, December 16, 2026. <a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/education/ai-products-controls/</a></li>
+        <li id="fn-2">Securly, &ldquo;Securly Blocks Google AI Mode and AI Overviews For K-12 Schools,&rdquo; press release, November 4, 2026. <a href="https://finance.yahoo.com/technology/ai/articles/securly-blocks-google-ai-mode-004800892.html" target="_blank" rel="noopener">https://finance.yahoo.com/technology/ai/articles/securly-blocks-google-ai-mode-004800892.html</a></li>
+        <li id="fn-3">GoGuardian, &ldquo;GoGuardian Introduces Google Search Controls, Enabling Districts to Keep Search Available and Choose How Students Can Use AI,&rdquo; press release, December 4, 2026. <a href="https://finance.yahoo.com/technology/ai/articles/goguardian-introduces-google-search-controls-113000025.html" target="_blank" rel="noopener">https://finance.yahoo.com/technology/ai/articles/goguardian-introduces-google-search-controls-113000025.html</a></li>
+        <li id="fn-4">DuckDuckGo, &ldquo;How to Deploy DuckDuckGo Private Search in Your Organization,&rdquo; help page, accessed December 19, 2026. <a href="https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/deploy-duckduckgo" target="_blank" rel="noopener">https://duckduckgo.com/duckduckgo-help-pages/get-duckduckgo/deploy-duckduckgo</a></li>
+        <li id="fn-5">Brave, &ldquo;Brave Search now offers new sites with no-AI, Safe Search, and school-safe defaults,&rdquo; December 7, 2026. <a href="https://brave.com/blog/search-subdomains" target="_blank" rel="noopener">https://brave.com/blog/search-subdomains</a></li>
+        <li id="fn-6">Jim Tyler, &ldquo;Hide AI Overview,&rdquo; open-source Chrome extension, GitHub, accessed December 19, 2026. <a href="https://github.com/jimrtyler/hide-ai-overview" target="_blank" rel="noopener">https://github.com/jimrtyler/hide-ai-overview</a></li>
+        <li id="fn-7">April Rubin, &ldquo;Google Says Schools Can&rsquo;t Have Search Without AI. Some Are Finding a Way,&rdquo; EdSurge, November 19, 2026. <a href="https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way" target="_blank" rel="noopener">https://www.edsurge.com/news/google-says-schools-cant-have-search-without-ai-some-are-finding-a-way</a></li>
+        <li id="fn-8">RaiseMark AI, &ldquo;Architecture,&rdquo; RaiseMark: AI Search Controls for K-12, GitHub. <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/docs/02-ARCHITECTURE.md" target="_blank" rel="noopener">https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/docs/02-ARCHITECTURE.md</a></li>
+        <li id="fn-9">RaiseMark AI, &ldquo;Privacy Policy,&rdquo; RaiseMark: AI Search Controls for K-12, GitHub. <a href="https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/PRIVACY.md" target="_blank" rel="noopener">https://github.com/andrewgitnersolutions/RM-AI-Search-Guard/blob/main/PRIVACY.md</a></li>
+        <li id="fn-10">Federal Trade Commission, &ldquo;FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children&rsquo;s Privacy Law by Turning its Gemini Service on by Default for Children,&rdquo; press release, December 16, 2026. <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law</a></li>
+      </ol>
+    </section>
+
+    <p class="disclaimer">RaiseMark AI is not affiliated with, endorsed by or sponsored by Google LLC. Google, Google Search, Google Chrome, ChromeOS and Chrome Web Store are trademarks of Google LLC. We haven&rsquo;t tested the other products named here.</p>
+
+  </main>
+
+</div>
+
+<script>
+  const links = document.querySelectorAll('.toc-link');
+  const sections = Array.from(links).map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        links.forEach(l => l.classList.remove('active'));
+        const id = '#' + entry.target.id;
+        const active = document.querySelector(`.toc-link[href="${id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-10% 0px -80% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
