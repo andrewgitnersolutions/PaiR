@@ -99,13 +99,17 @@ Whenever a navigation item is added, modified, or removed:
 
 ## 7. Staging & Production Deployment Protocol
 
-### Working Branch:
-- All interactive development in this Antigravity project workspace occurs on the `staging` branch.
-- Changes on `staging` are deployed to the private, unindexed partner preview environment:
-  `https://andrewgitnersolutions.github.io/raisemark-staging/`
-- Run `./scripts/deploy-staging.sh` or push to `staging` to update the preview immediately.
+Repositories:
+- **Public site:** `andrewgitnersolutions/RM-Website` (remote `origin`). GitHub Pages serves `main` at `https://raisemarkai.com`.
+- **Partner preview:** `andrewgitnersolutions/raisemark-staging`, served at `https://andrewgitnersolutions.github.io/raisemark-staging/`. It is a generated build: never edit or commit to it directly.
 
-### Production Promotion Action:
-- To deploy approved changes to the public website, invoke `/raisemark-website-push-to-prod` (or run `./scripts/publish-to-public.sh`).
-- Pipeline: `staging` &rarr; `public` &rarr; `main` &rarr; `https://raisemarkai.com`.
-- This ensures partner review (Dwight Jones, Don Peterson) and safety gates are satisfied prior to open web release.
+Flow:
+1. Work and commit on the `staging` branch.
+2. Run `./scripts/deploy-staging.sh`. It pushes `staging`, rebuilds the preview, and opens or updates the pull request `staging` -> `main`. Pushing `staging` by hand does **not** update the preview.
+3. Partners (Dwight Jones, Don Peterson) review the preview and record approval in the Partner Review Notes doc or by email.
+4. Merging the pull request (merge commit) publishes to `raisemarkai.com` automatically.
+
+Rules:
+- **Never push or commit directly to `main`.** All publishing goes through the pull request.
+- **Never merge the pull request** unless Andrew says the partners approved and asks you to publish.
+- The `public` branch is retired. Do not use it.
