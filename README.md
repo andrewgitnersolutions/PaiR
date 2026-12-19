@@ -30,6 +30,7 @@ website/
 ├── method.html                 # Proprietary Method (Compass, Map, Path)
 ├── ai-360-review.html          # AI 360 Review diagnostic (Compass Stage)
 ├── articles.html               # Article directory and resource hub
+├── articles-archive.html       # Articles published more than 364 days ago
 ├── article-*.html              # Individual research briefings and articles
 ├── policy-check-up.html        # Interactive K-12 AI Policy Check-Up tool
 ├── ai-policy-tracker.html      # 50-State K-12 AI Policy Tracker
@@ -39,6 +40,7 @@ website/
 │   └── policy-check-up.css     # Custom styling for interactive quiz tool
 ├── js/
 │   ├── script.js               # Navigation menu toggle, global interaction, form submission logic
+│   ├── archive.js              # Moves articles to the archive once they pass 364 days
 │   └── policy-check-up.js      # Logic for interactive score calculation and recommendations
 ├── assets/                     # Logos, article images, favicons, and media
 ├── CNAME                       # GitHub Pages custom domain configuration (raisemarkai.com)
@@ -101,7 +103,7 @@ Using a local HTTP server ensures absolute paths, relative links, and asset fetc
 5. **Link the Article on `articles.html`**:
    Open `articles.html` and insert a new `<article class="article-card">` snippet inside the `.articles-grid` container:
    ```html
-   <article class="article-card">
+   <article class="article-card" data-published="2026-07-28">
        <div class="article-card__img" style="background-image: url('assets/ai-privacy-hero.png'); background-size: cover; background-position: center;"></div>
        <div class="article-card__body">
            <div class="article-card__meta"><span>Privacy & Compliance</span><span>5 min read</span></div>
@@ -111,6 +113,10 @@ Using a local HTTP server ensures absolute paths, relative links, and asset fetc
        </div>
    </article>
    ```
+
+   `data-published` must match `datePublished` in the article's JSON-LD, and the article must load `js/archive.js` before `</body>`. The deploy script stops if either is missing.
+
+   **Archiving is automatic.** Once an article is more than 364 days old, `js/archive.js` lists it on `articles-archive.html` instead of `articles.html`, and the next deploy writes the move into the HTML (`scripts/archive-articles.py`). The article keeps its URL. Cards without `data-published`, such as the 50-State Tracker, never move.
 
 6. **Update `sitemap.xml`**:
    Open `sitemap.xml` and add your new page URL so Google indexes it:

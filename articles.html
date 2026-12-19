@@ -192,9 +192,13 @@
         <!-- Articles Grid -->
         <section class="section">
             <div class="container">
-                <h2 class="sr-only">All Articles and Resources</h2>
-                <div class="articles-grid">
-                    <article class="article-card">
+                <nav class="section-tabs" aria-label="Article sections">
+                    <a href="articles.html" aria-current="page">Current</a>
+                    <a href="articles-archive.html">Archive</a>
+                </nav>
+                <h2 class="sr-only">Current Articles and Resources</h2>
+                <div class="articles-grid" data-articles="current">
+                    <article class="article-card" data-published="2026-12-16">
                         <div class="article-card__img" style="background-image: url('assets/no-answer-key.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>3 min read</span></div>
@@ -203,7 +207,7 @@
                             <a href="article-no-answer-key.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-09-08">
                         <div class="article-card__img" style="background-image: url('assets/app-store-layer.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>5 min read</span></div>
@@ -212,7 +216,7 @@
                             <a href="article-app-store-layer.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-07-29">
                         <div class="article-card__img" style="background-image: url('assets/confidence-scores.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>10 min read</span></div>
@@ -221,7 +225,7 @@
                             <a href="article-confidence-scores.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-06-27">
                         <div class="article-card__img" style="background-image: url('assets/readiness-mirage.png'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>9 min read</span></div>
@@ -239,7 +243,7 @@
                             <a href="ai-policy-tracker.html" class="article-card__link">Open Tracker</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-04-12">
                         <div class="article-card__img" style="background-image: url('assets/mood-swings.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>8 min read</span></div>
@@ -248,7 +252,7 @@
                             <a href="article-mood-swings.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-03-24">
                         <div class="article-card__img" style="background-image: url('assets/lying-mirror.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Behavioral Science</span><span>12 min read</span></div>
@@ -257,7 +261,7 @@
                             <a href="article-lying-mirror.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-03-15">
                         <div class="article-card__img" style="background-image: url('assets/echo-chamber.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>12 min read</span></div>
@@ -266,7 +270,7 @@
                             <a href="article-echo-chamber.html" class="article-card__link">Read Full Article</a>
                         </div>
                     </article>
-                    <article class="article-card">
+                    <article class="article-card" data-published="2026-03-05">
                         <div class="article-card__img" style="background-image: url('assets/negotiating-agents.jpg'); background-size: cover; background-position: center;"></div>
                         <div class="article-card__body">
                             <div class="article-card__meta"><span>Research &amp; Analysis</span><span>10 min read</span></div>
@@ -349,6 +353,7 @@
     </footer>
 
     <script src="js/script.js"></script>
+    <script src="js/archive.js"></script>
 </body>
 
 </html>

@@ -15,6 +15,7 @@ RaiseMark advises superintendents, cabinets, technology directors, and school bo
 
 ## Research Briefings
 - [All Research Briefings](https://raisemarkai.com/articles.html): Index of RaiseMark research briefings and K-12 AI insights.
+- [Article Archive](https://raisemarkai.com/articles-archive.html): RaiseMark articles published more than 364 days ago, kept for reference.
 - [RSS Feed](https://raisemarkai.com/rss.xml): XML feed of published RaiseMark research briefings.
 - [Where No Answer Key Exists](https://raisemarkai.com/article-no-answer-key.html): Teaching students to function in a world with AI means building skills for problems that have no answer key. (Published 2026-12-16)
 - [Two-Thirds of App-Store AI Tools Market to Schools, but Fewer Than 3% Protect Student Data](https://raisemarkai.com/article-app-store-layer.html): One in five K-12 AI tools has no website, bypassing district procurement and filters. Research into 1,455 AI tools reveals the shadow-AI blind spot in schools. (Published 2026-09-08)

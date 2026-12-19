@@ -465,6 +465,35 @@ p {
   gap: 2rem;
 }
 
+/* Sub-navigation between the current articles and the archive */
+.section-tabs {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-tabs a {
+  padding: 0.75rem 0;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+.section-tabs a:hover,
+.section-tabs a[aria-current="page"] {
+  color: var(--navy);
+}
+
+.section-tabs a[aria-current="page"] {
+  border-bottom-color: var(--crimson);
+}
+
+.articles-grid:has(.article-card) + .archive-empty {
+  display: none;
+}
+
 /* ==== Resource List ==== */
 .resource-item {
   display: flex;
