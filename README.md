@@ -32,7 +32,7 @@ website/
 ├── articles.html               # Article directory and resource hub
 ├── article-*.html              # Individual research briefings and articles
 ├── policy-check-up.html        # Interactive K-12 AI Policy Check-Up tool
-├── ai-policy-tracker.html      # 50-State K-12 AI Policy Legal Tracker
+├── ai-policy-tracker.html      # 50-State K-12 AI Policy Tracker
 ├── contact.html                # Contact page with Formspree contact form
 ├── css/
 │   ├── global.css              # Main stylesheet (color variables, header/footer, grid system)
@@ -55,7 +55,7 @@ Since the site consists of static files, running it locally requires no build co
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/andrewgitnersolutions/PaiR.git website
+git clone https://github.com/andrewgitnersolutions/RM-Website.git website
 cd website
 ```
 
@@ -177,55 +177,26 @@ Using a local HTTP server ensures absolute paths, relative links, and asset fetc
 
 ## 🤝 Partner Review & Staging Workflow
 
-To ensure that partners (**Dwight Jones**, **Don Peterson**, and **Andrew Gitner**) can review proposed website changes and discuss them before they go public, the project uses a two-tier release workflow:
+Partners (**Dwight Jones**, **Don Peterson**, and **Andrew Gitner**) review every change on a preview site before it goes public.
 
 ```
-[ Antigravity / staging branch ]
-             │
-             ▼
-[ Private Staging Preview Site: andrewgitnersolutions.github.io/raisemark-staging/ ]
-             │
-             │ (Dwight & Don review, discuss in Google Doc / Email, and approve)
-             ▼
-[ /raisemark-website-push-to-prod ]
-             │
-             ▼
-[ public branch ➔ main branch ➔ raisemarkai.com (Live Web) ]
+[ staging branch ]
+        │  ./scripts/deploy-staging.sh
+        ▼
+[ Preview: andrewgitnersolutions.github.io/raisemark-staging/ ]  +  [ Pull request: staging ➔ main ]
+        │  Dwight & Don review and approve (Google Doc / email)
+        ▼
+[ Andrew merges the pull request ]
+        │  GitHub Pages builds main
+        ▼
+[ raisemarkai.com ]
 ```
 
-### 1. Developing on the `staging` Branch
-- All day-to-day conversational editing with Antigravity happens on the **`staging`** branch.
-- To deploy your latest work to the partner staging site, run:
-  ```bash
-  ./scripts/deploy-staging.sh
-  ```
-  *(or push to the `staging` branch on GitHub).*
-- The private staging preview updates within seconds at:
-  👉 **`https://andrewgitnersolutions.github.io/raisemark-staging/`**
+1. Commit your work on the **`staging`** branch.
+2. Run `./scripts/deploy-staging.sh`. It pushes `staging`, rebuilds the preview, and prints the preview link and the pull request link. (Use `--dry-run` to check the build without pushing.)
+3. Share the preview link. Its review bar links to the Partner Review Notes doc, an email to the partners, and the live page for comparison.
+4. Once approved, merge the pull request on GitHub using **Create a merge commit**. The site updates in about 1 to 2 minutes.
 
-### 2. Partner Review & Discussion
-- Share the staging link with Dwight and Don.
-- The staging preview features a top **Partner Review Bar** that allows partners to:
-  - Open the **Partner Review Notes Google Doc** in Google Drive (`Website Management` folder).
-  - Open a pre-addressed email thread to all three partners.
-  - Compare pages side-by-side with the live production site.
-- Record any copy edits, legal adjustments, or pricing reviews in the notes document.
+The pull request tracks the `staging` branch, so anything deployed after an approval is added to it. Check the commit listed in the pull request before merging.
 
-### 3. Deploying Approved Changes to Production
-
-Once partner sign-off is complete, you have two simple ways to deploy to the live site:
-
-- **Option A (Inside Antigravity — Recommended):**
-  Simply type the action command:
-  ```text
-  /raisemark-website-push-to-prod
-  ```
-  Antigravity will verify all pre-flight checks, merge `staging` into `public`, and push directly to `main` on GitHub to launch the updates live to [raisemarkai.com](https://raisemarkai.com).
-
-- **Option B (Terminal Command):**
-  Run the promotion script directly:
-  ```bash
-  ./scripts/publish-to-public.sh
-  ```
-
-Changes take approximately **1 to 2 minutes** to build and publish on [raisemarkai.com](https://raisemarkai.com).
+Both repositories are public, and the preview is only hidden from search engines, not password protected.

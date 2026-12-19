@@ -9,7 +9,7 @@ RaiseMark advises superintendents, cabinets, technology directors, and school bo
 - [About RaiseMark](https://raisemarkai.com/about.html): Firm mission, operating principles, and evidence-led approach to K-12 district AI adoption.
 - [The RaiseMark Methodology (Compass, Map, Path)](https://raisemarkai.com/method.html): Three-stage governance model separating diagnostic auditing, policy development, and ongoing advisory.
 - [K-12 AI 360 Review](https://raisemarkai.com/ai-360-review.html): Diagnostic audit of district AI tools, network/SSO telemetry, FERPA/COPPA exposure, and CUEI-AI Retain/Right-Size/Sunset/Discourage determinations.
-- [50-State K-12 AI Policy & AUP Legal Tracker](https://raisemarkai.com/ai-policy-tracker.html): State-by-state tracker of statutory and state-board mandates (9 states: FL, ID, MD, NC, OH, OK, TN, UT, VA), voluntary DOE guidance (33 states), and emerging status (8 states), updated December 2026 with statutory deadlines and official guidance links.
+- [50-State K-12 AI Policy & AUP Tracker](https://raisemarkai.com/ai-policy-tracker.html): State-by-state tracker of statutory and state-board mandates (9 states: FL, ID, MD, NC, OH, OK, TN, UT, VA), voluntary DOE guidance (33 states), and emerging status (8 states), updated December 2026 with statutory deadlines and official guidance links.
 - [K-12 AI Policy Check-Up](https://raisemarkai.com/policy-check-up.html): Free 10-question diagnostic benchmarking district Acceptable Use Policy readiness across classrooms and student devices.
 - [Contact RaiseMark](https://raisemarkai.com/contact.html): Schedule an AI 360 Review, AUP consultation, or cabinet briefing.
 
